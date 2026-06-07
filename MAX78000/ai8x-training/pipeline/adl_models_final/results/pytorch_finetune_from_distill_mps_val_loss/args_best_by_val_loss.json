@@ -1,0 +1,46 @@
+{
+  "args": {
+    "batch_size": 50,
+    "data_root": "/Users/berkay/MLonMCU/AI/ai8x-training/data/adl_30hz_clean",
+    "device": "mps",
+    "epochs": 60,
+    "eval_initial": false,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lr": 0.0001,
+    "models": [
+      "small"
+    ],
+    "no_save_checkpoints": true,
+    "num_workers": 0,
+    "out_dir": "pipeline/adl_models_final/results/pytorch_finetune_from_distill_mps_val_loss",
+    "seed": 1,
+    "select_by": "val_loss",
+    "src_ckpt_root": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/checkpoints/distill_pelin_adl",
+    "ssl_root": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables",
+    "weight_decay": 0.0001
+  },
+  "classes": [
+    "climb_stairs",
+    "drink_glass",
+    "getup_bed",
+    "pour_water",
+    "walk"
+  ],
+  "subjects": [
+    "f1",
+    "f2",
+    "f3",
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+  ]
+}

@@ -1,0 +1,68 @@
+2026-06-06 15:42:15,066 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/eval_wisdm_final_minqat_small_kd_fold2_q8___2026.06.06-154215/eval_wisdm_final_minqat_small_kd_fold2_q8___2026.06.06-154215.log
+2026-06-06 15:42:15,066 - Configuring device: MAX78000, simulate=True.
+2026-06-06 15:42:15,217 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/trained/q8/har-wisdm-final-small-minqat-fold2-q8.pth.tar
+2026-06-06 15:42:15,220 - => Checkpoint contents:
++----------------------+-------------+--------------+
+| Key                  | Type        | Value        |
+|----------------------+-------------+--------------|
+| arch                 | str         | ai85harsmall |
+| compression_sched    | dict        |              |
+| epoch                | int         | 2            |
+| extras               | dict        |              |
+| optimizer_state_dict | dict        |              |
+| optimizer_type       | type        | Adam         |
+| state_dict           | OrderedDict |              |
++----------------------+-------------+--------------+
+
+2026-06-06 15:42:15,220 - => Checkpoint['extras'] contents:
++------------------+--------+--------------------+
+| Key              | Type   | Value              |
+|------------------+--------+--------------------|
+| best_epoch       | int    | 2                  |
+| best_mAP         | int    | 0                  |
+| best_top1        | float  | 79.11686586985391  |
+| best_val_loss    | float  | 0.7016870775183691 |
+| clipping_method  | str    | MAX_BIT_SHIFT      |
+| current_mAP      | int    | 0                  |
+| current_top1     | float  | 79.11686586985391  |
+| current_val_loss | float  | 0.7016870775183691 |
+| select_best_by   | str    | val_loss           |
++------------------+--------+--------------------+
+
+2026-06-06 15:42:15,223 - Loaded compression schedule from checkpoint (epoch 2)
+2026-06-06 15:42:15,279 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/trained/q8/har-wisdm-final-small-minqat-fold2-q8.pth.tar'
+2026-06-06 15:42:15,283 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-06 15:42:15,283 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-06 15:42:15,424 - torch.compile() not available, using "eager" mode
+2026-06-06 15:42:15,425 - Dataset sizes:
+	test=6097
+2026-06-06 15:42:15,425 - --- test (ckpt) ---------------------
+2026-06-06 15:42:15,425 - 6097 samples (256 per mini-batch)
+2026-06-06 15:42:15,731 - ==> Saving sample at index 10 to sample_wisdm_fold2.npy
+2026-06-06 15:42:15,941 - Test: [   10/   24]    Loss 0.804799    Top1 78.476562    Top5 96.953125    
+2026-06-06 15:42:16,229 - Test: [   20/   24]    Loss 0.809458    Top1 78.183594    Top5 97.109375    
+2026-06-06 15:42:16,510 - Test: [   24/   24]    Loss 0.799032    Top1 78.300804    Top5 97.096933    
+2026-06-06 15:42:16,510 - ==> Top1: 78.301    Top5: 97.097    Loss: 0.799
+
+2026-06-06 15:42:16,510 - ==> Confusion:
+[[330   0   0   3   0   3   0   5   0   0   0   0   0   0   0   0   0   0]
+ [  0 159   0   0  15   3   0   0  56  38  14  40   0  14   0   0   0   2]
+ [  0   0 289   0   0   0   0  10   0   0   0   0   0   0  42   0   0   0]
+ [  2   0   4 333   0   0   0   0   0   0   0   0   1   0   0   0   0   0]
+ [  0  24   0   0 227   1   0   0   0  42  15  21   0   8   0   0   0   3]
+ [  0   1   0   0   0 308   0  13   5   2   0   1   7   0   0   0   0   0]
+ [  0   0   0   0   0   0 336   0   0   0   0   0   2   0   0   0   0   0]
+ [ 11   0   0   0   0   6   0 318   0   1   0   0   4   0   0   0   0   0]
+ [  0  26  13   0  15   3   0   2 219   9   7  40   0   1   1   1   0   1]
+ [  0  77   0   0  51   1   0   0  25  86  32  34   0  30   2   1   0   2]
+ [  2  29   0   0   7  19   0   3   8  24 173   7   0  48   2   5   0   1]
+ [  0  14   0   0  34   1   0   0  11  19   4 245   0   8   0   0   0   0]
+ [  2   0   0   0   0   8   0  18   0   0   0   0 283   0   0   0  31   0]
+ [  2  10   2   0  15   2   0   7   3   8  31   2   1 237   0   6   0   9]
+ [  0   0   7   0   0   0   2   1   0   0   0   0   0   2 325   5   0   0]
+ [  0   1   4   0   0   1   0   2   3   0   1   0   0   0   0 296   0  32]
+ [  0   0   0   1   0  19   0   3   0   0   0   0  18   0   0   0 300   0]
+ [  0   2   0   0   0   0   0   0   2   2   1   0   0   0   0  18   0 310]]
+
+2026-06-06 15:42:16,511 - 
+2026-06-06 15:42:16,511 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/eval_wisdm_final_minqat_small_kd_fold2_q8___2026.06.06-154215/eval_wisdm_final_minqat_small_kd_fold2_q8___2026.06.06-154215.log

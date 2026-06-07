@@ -1,0 +1,38 @@
+2026-06-05 18:23:26,865 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/yamlcheck_adl_final_resnet_kd_fold0___2026.06.05-182326/yamlcheck_adl_final_resnet_kd_fold0___2026.06.05-182326.log
+2026-06-05 18:23:26,865 - Configuring device: MAX78000, simulate=False.
+2026-06-05 18:23:26,865 - --optimizer not set, selecting SGD.
+2026-06-05 18:23:26,866 - Initial learning rate (--lr) not set, selecting 0.100000.
+2026-06-05 18:23:27,018 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_resnet_kd_fold0___2026.06.05-181854/adl_final_resnet_kd_fold0_qat_best.pth.tar
+2026-06-05 18:23:27,022 - => Checkpoint contents:
++----------------------+-------------+---------------+
+| Key                  | Type        | Value         |
+|----------------------+-------------+---------------|
+| arch                 | str         | ai85harresnet |
+| compression_sched    | dict        |               |
+| epoch                | int         | 5             |
+| extras               | dict        |               |
+| optimizer_state_dict | dict        |               |
+| optimizer_type       | type        | Adam          |
+| state_dict           | OrderedDict |               |
++----------------------+-------------+---------------+
+
+2026-06-05 18:23:27,022 - => Checkpoint['extras'] contents:
++--------------+--------+---------+
+| Key          | Type   |   Value |
+|--------------+--------+---------|
+| best_epoch   | int    |  5      |
+| best_mAP     | int    |  0      |
+| best_top1    | float  | 73.6364 |
+| current_mAP  | int    |  0      |
+| current_top1 | float  | 73.6364 |
++--------------+--------+---------+
+
+2026-06-05 18:23:27,023 - Loaded compression schedule from checkpoint (epoch 5)
+2026-06-05 18:23:27,080 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_resnet_kd_fold0___2026.06.05-181854/adl_final_resnet_kd_fold0_qat_best.pth.tar'
+2026-06-05 18:23:27,084 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-05 18:23:27,085 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-05 18:23:29,296 - ERROR: Activation layer res1.relu does not follow Conv/Linear layer res1.add!
+2026-06-05 18:23:29,296 - ERROR: Activation layer res2.relu does not follow Conv/Linear layer res2.add!
+2026-06-05 18:23:29,296 - ERROR: Activation layer res3.relu does not follow Conv/Linear layer res3.add!
+2026-06-05 18:23:29,299 - 
+2026-06-05 18:23:29,299 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/yamlcheck_adl_final_resnet_kd_fold0___2026.06.05-182326/yamlcheck_adl_final_resnet_kd_fold0___2026.06.05-182326.log

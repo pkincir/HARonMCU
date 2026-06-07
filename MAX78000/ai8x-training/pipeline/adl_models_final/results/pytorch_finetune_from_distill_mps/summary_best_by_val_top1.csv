@@ -1,0 +1,2 @@
+model,select_by,folds,mean_macro_f1,std_macro_f1,mean_top1,std_top1,initial_mean_macro_f1,initial_std_macro_f1
+small,val_top1,0 1 2 3 4 5 6,0.8318061511327217,0.0805260509999468,0.8536014769064347,0.08017495310950215,0.7286072240226974,0.0979570039572954

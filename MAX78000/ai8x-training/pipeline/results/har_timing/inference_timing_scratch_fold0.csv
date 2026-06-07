@@ -1,0 +1,4 @@
+model,init,fold,cycles,expected_us_50mhz,expected_ms_50mhz,actual_us,actual_ms,ratio_actual_expected,project_dir
+Tiny,scratch,0,12073,241.460,0.241460,252,0.252000,1.044,/Users/berkay/MLonMCU/AI/ai8x-synthesis/synthed_net/har-tiny-scratch-fold0/har-tiny-scratch-fold0
+Small,scratch,0,44935,898.700,0.898700,910,0.910000,1.013,/Users/berkay/MLonMCU/AI/ai8x-synthesis/synthed_net/har-small-scratch-fold0/har-small-scratch-fold0
+ResNet,scratch,0,94009,1880.180,1.880180,1891,1.891000,1.006,/Users/berkay/MLonMCU/AI/ai8x-synthesis/synthed_net/har-resnet-scratch-fold0/har-resnet-scratch-fold0

@@ -1,0 +1,5 @@
+- data=capture24_10s
+- evaluation=all
+- data.data_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/dataset/downstream/capture24_30hz_full
+- evaluation.flip_net_path=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/model_check_point/mtl_best.mdl
+- report_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/

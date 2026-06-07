@@ -1,0 +1,53 @@
+2026-06-06 14:09:11,501 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/eval_adl_final_minqat_resnet_kd_fold2_q8___2026.06.06-140911/eval_adl_final_minqat_resnet_kd_fold2_q8___2026.06.06-140911.log
+2026-06-06 14:09:11,501 - Configuring device: MAX78000, simulate=True.
+2026-06-06 14:09:11,675 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/trained/q8/har-adl-final-resnet-fold2-q8.pth.tar
+2026-06-06 14:09:11,679 - => Checkpoint contents:
++----------------------+-------------+---------------+
+| Key                  | Type        | Value         |
+|----------------------+-------------+---------------|
+| arch                 | str         | ai85harresnet |
+| compression_sched    | dict        |               |
+| epoch                | int         | 2             |
+| extras               | dict        |               |
+| optimizer_state_dict | dict        |               |
+| optimizer_type       | type        | Adam          |
+| state_dict           | OrderedDict |               |
++----------------------+-------------+---------------+
+
+2026-06-06 14:09:11,680 - => Checkpoint['extras'] contents:
++------------------+--------+-------------------+
+| Key              | Type   | Value             |
+|------------------+--------+-------------------|
+| best_epoch       | int    | 2                 |
+| best_mAP         | int    | 0                 |
+| best_top1        | float  | 87.27272727272728 |
+| best_val_loss    | float  | 0.559302399555842 |
+| clipping_method  | str    | MAX_BIT_SHIFT     |
+| current_mAP      | int    | 0                 |
+| current_top1     | float  | 87.27272727272728 |
+| current_val_loss | float  | 0.559302399555842 |
+| select_best_by   | str    | val_loss          |
++------------------+--------+-------------------+
+
+2026-06-06 14:09:11,683 - Loaded compression schedule from checkpoint (epoch 2)
+2026-06-06 14:09:11,748 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/trained/q8/har-adl-final-resnet-fold2-q8.pth.tar'
+2026-06-06 14:09:11,753 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-06 14:09:11,753 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-06 14:09:11,782 - torch.compile() not available, using "eager" mode
+2026-06-06 14:09:11,782 - Dataset sizes:
+	test=36
+2026-06-06 14:09:11,782 - --- test (ckpt) ---------------------
+2026-06-06 14:09:11,782 - 36 samples (256 per mini-batch)
+2026-06-06 14:09:12,127 - ==> Saving sample at index 10 to sample_adl_fold2.npy
+2026-06-06 14:09:12,147 - Test: [    1/    1]    Loss 1.029983    Top1 75.000000    
+2026-06-06 14:09:12,147 - ==> Top1: 75.000    Loss: 1.030
+
+2026-06-06 14:09:12,147 - ==> Confusion:
+[[6 0 0 0 0]
+ [0 4 0 0 0]
+ [0 0 8 8 0]
+ [0 1 0 1 0]
+ [0 0 0 0 8]]
+
+2026-06-06 14:09:12,147 - 
+2026-06-06 14:09:12,148 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/eval_adl_final_minqat_resnet_kd_fold2_q8___2026.06.06-140911/eval_adl_final_minqat_resnet_kd_fold2_q8___2026.06.06-140911.log

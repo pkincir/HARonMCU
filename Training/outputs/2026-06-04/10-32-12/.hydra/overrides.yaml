@@ -1,0 +1,12 @@
+- data=wisdm_10s
+- evaluation=all
+- gpu=-1
+- +model.teacher_arch=isplinception
+- evaluation.load_weights=true
+- evaluation.flip_net_path=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/checkpoints/teacher_ssl_mtl/ssl_mtl_isplinception_cap24_tasks-all_bs2_n256_seed42_04-06-2026_00-33-34_cap24_b2_s256_pat15.pt
+- evaluation.evaluation_name=ispl_ssl_cap24_ft_all_pat15
+- evaluation.patience=15
+- evaluation.num_workers=6
+- data.batch_size=256
+- data.data_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/dataset/downstream/wisdm_30hz_clean
+- report_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/

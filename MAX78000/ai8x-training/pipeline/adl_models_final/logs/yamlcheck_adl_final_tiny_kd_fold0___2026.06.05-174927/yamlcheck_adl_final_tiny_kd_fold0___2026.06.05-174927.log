@@ -1,0 +1,35 @@
+2026-06-05 17:49:27,378 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/yamlcheck_adl_final_tiny_kd_fold0___2026.06.05-174927/yamlcheck_adl_final_tiny_kd_fold0___2026.06.05-174927.log
+2026-06-05 17:49:27,378 - Configuring device: MAX78000, simulate=False.
+2026-06-05 17:49:27,378 - --optimizer not set, selecting SGD.
+2026-06-05 17:49:27,378 - Initial learning rate (--lr) not set, selecting 0.100000.
+2026-06-05 17:49:27,509 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold0___2026.06.05-174646/adl_final_tiny_kd_fold0_qat_best.pth.tar
+2026-06-05 17:49:27,512 - => Checkpoint contents:
++----------------------+-------------+-------------+
+| Key                  | Type        | Value       |
+|----------------------+-------------+-------------|
+| arch                 | str         | ai85hartiny |
+| compression_sched    | dict        |             |
+| epoch                | int         | 17          |
+| extras               | dict        |             |
+| optimizer_state_dict | dict        |             |
+| optimizer_type       | type        | Adam        |
+| state_dict           | OrderedDict |             |
++----------------------+-------------+-------------+
+
+2026-06-05 17:49:27,512 - => Checkpoint['extras'] contents:
++--------------+--------+---------+
+| Key          | Type   |   Value |
+|--------------+--------+---------|
+| best_epoch   | int    | 17      |
+| best_mAP     | int    |  0      |
+| best_top1    | float  | 85.4545 |
+| current_mAP  | int    |  0      |
+| current_top1 | float  | 85.4545 |
++--------------+--------+---------+
+
+2026-06-05 17:49:27,513 - Loaded compression schedule from checkpoint (epoch 17)
+2026-06-05 17:49:27,554 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold0___2026.06.05-174646/adl_final_tiny_kd_fold0_qat_best.pth.tar'
+2026-06-05 17:49:27,557 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-05 17:49:27,557 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-05 17:49:28,609 - 
+2026-06-05 17:49:28,609 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/yamlcheck_adl_final_tiny_kd_fold0___2026.06.05-174927/yamlcheck_adl_final_tiny_kd_fold0___2026.06.05-174927.log

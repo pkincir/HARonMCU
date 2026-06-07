@@ -1,0 +1,60 @@
+{
+  "args": {
+    "T": 2.0,
+    "alpha": 0.5,
+    "batch_size": 50,
+    "ckpt_dir": "student/checkpoints",
+    "data_root": "data/adl_30hz_clean",
+    "device": "auto",
+    "input_scale": null,
+    "lr": 0.001,
+    "model": "tiny",
+    "no_augmentation": true,
+    "num_epoch": 200,
+    "num_workers": 4,
+    "patience": 15,
+    "report_dir": "reports",
+    "run_label": "m1val_ai8x_noaug",
+    "seed": 42,
+    "student_input_scale": "ai8x",
+    "teacher_ckpt_dir": ".",
+    "teacher_input_scale": "raw",
+    "val_fallback_subject": "f2",
+    "val_policy": "fixed-subject",
+    "val_subject": "m1",
+    "weight_decay": 0.0001
+  },
+  "checkpoint_path": "student/checkpoints/distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug_fold4_m2.pt",
+  "classes": [
+    "climb_stairs",
+    "drink_glass",
+    "getup_bed",
+    "pour_water",
+    "walk"
+  ],
+  "confusion_path": "reports/distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug_confusion.json",
+  "fold": 4,
+  "history_path": "student/checkpoints/distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug_fold4_m2_history.csv",
+  "input_shape": [
+    635,
+    3,
+    300
+  ],
+  "n_test": 51,
+  "n_train": 474,
+  "n_val": 110,
+  "predictions_path": "reports/distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug_predictions.csv",
+  "report_path": "reports/distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug.csv",
+  "run_tag": "distill_tiny_sai8x_trraw_noaug_val-m1-fbf2_T2.0_a0.5_seed42_08-05-2026_22-28-41_m1val_ai8x_noaug",
+  "script": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/train_distill.py",
+  "teacher_path": "./27-04-2026_180549tmp_fold4.pt",
+  "test_subject": "m2",
+  "train_subjects": [
+    "f1",
+    "f2",
+    "f3",
+    "m3",
+    "m4"
+  ],
+  "val_subject": "m1"
+}

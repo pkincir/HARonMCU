@@ -1,0 +1,5 @@
+- data=adl_10s
+- data.data_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/data/adl_30hz_clean
+- report_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/
+- evaluation=all
+- evaluation.flip_net_path=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/model_check_point/mtl_best.mdl

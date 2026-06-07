@@ -1,0 +1,13 @@
+FROM --platform=linux/amd64 ubuntu:22.04
+
+RUN apt-get update && apt-get install -y \
+    curl gnupg ca-certificates \
+ && curl -fsSL https://packages.cloud.google.com/apt/doc/apt-key.gpg \
+    | gpg --dearmor -o /usr/share/keyrings/coral-edgetpu.gpg \
+ && echo "deb [signed-by=/usr/share/keyrings/coral-edgetpu.gpg] https://packages.cloud.google.com/apt coral-edgetpu-stable main" \
+    > /etc/apt/sources.list.d/coral-edgetpu.list \
+ && apt-get update \
+ && apt-get install -y edgetpu-compiler \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work

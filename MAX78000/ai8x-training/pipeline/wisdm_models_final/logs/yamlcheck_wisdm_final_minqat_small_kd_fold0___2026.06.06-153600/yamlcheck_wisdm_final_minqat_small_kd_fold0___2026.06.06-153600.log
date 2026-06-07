@@ -1,0 +1,38 @@
+2026-06-06 15:36:00,872 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/yamlcheck_wisdm_final_minqat_small_kd_fold0___2026.06.06-153600/yamlcheck_wisdm_final_minqat_small_kd_fold0___2026.06.06-153600.log
+2026-06-06 15:36:00,873 - Configuring device: MAX78000, simulate=False.
+2026-06-06 15:36:00,873 - --optimizer not set, selecting SGD.
+2026-06-06 15:36:00,873 - Initial learning rate (--lr) not set, selecting 0.100000.
+2026-06-06 15:36:01,035 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_small_kd_fold0___2026.06.06-153504/wisdm_final_minqat_small_kd_fold0_qat_best.pth.tar
+2026-06-06 15:36:01,044 - => Checkpoint contents:
++----------------------+-------------+--------------+
+| Key                  | Type        | Value        |
+|----------------------+-------------+--------------|
+| arch                 | str         | ai85harsmall |
+| compression_sched    | dict        |              |
+| epoch                | int         | 2            |
+| extras               | dict        |              |
+| optimizer_state_dict | dict        |              |
+| optimizer_type       | type        | Adam         |
+| state_dict           | OrderedDict |              |
++----------------------+-------------+--------------+
+
+2026-06-06 15:36:01,044 - => Checkpoint['extras'] contents:
++------------------+--------+--------------------+
+| Key              | Type   | Value              |
+|------------------+--------+--------------------|
+| best_epoch       | int    | 2                  |
+| best_mAP         | int    | 0                  |
+| best_top1        | float  | 83.56792144026186  |
+| best_val_loss    | float  | 0.4822395153103336 |
+| current_mAP      | int    | 0                  |
+| current_top1     | float  | 83.56792144026186  |
+| current_val_loss | float  | 0.4822395153103336 |
+| select_best_by   | str    | val_loss           |
++------------------+--------+--------------------+
+
+2026-06-06 15:36:01,044 - Loaded compression schedule from checkpoint (epoch 2)
+2026-06-06 15:36:01,101 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_small_kd_fold0___2026.06.06-153504/wisdm_final_minqat_small_kd_fold0_qat_best.pth.tar'
+2026-06-06 15:36:01,106 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-06 15:36:01,106 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-06 15:36:02,751 - 
+2026-06-06 15:36:02,751 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/yamlcheck_wisdm_final_minqat_small_kd_fold0___2026.06.06-153600/yamlcheck_wisdm_final_minqat_small_kd_fold0___2026.06.06-153600.log

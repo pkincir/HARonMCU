@@ -1,0 +1,53 @@
+{
+  "ckpt_pattern": [
+    "04-06-2026_10:32:12tmp_fold{fold}.pt",
+    "04-06-2026_16:30:21tmp_fold{fold}.pt"
+  ],
+  "data_root": "../dataset/downstream/wisdm_30hz_clean",
+  "fold_macro_f1_mean": 0.7499790987017587,
+  "fold_macro_f1_std": 0.028373794744828807,
+  "folds": [
+    {
+      "checkpoint": "04-06-2026_10:32:12tmp_fold0.pt",
+      "fold": 0,
+      "fold_macro_f1": 0.7288765154065614,
+      "n_subjects": 10,
+      "n_test": 6087
+    },
+    {
+      "checkpoint": "04-06-2026_10:32:12tmp_fold1.pt",
+      "fold": 1,
+      "fold_macro_f1": 0.7409170470257438,
+      "n_subjects": 10,
+      "n_test": 6078
+    },
+    {
+      "checkpoint": "04-06-2026_10:32:12tmp_fold2.pt",
+      "fold": 2,
+      "fold_macro_f1": 0.7579886715594373,
+      "n_subjects": 10,
+      "n_test": 6097
+    },
+    {
+      "checkpoint": "04-06-2026_16:30:21tmp_fold3.pt",
+      "fold": 3,
+      "fold_macro_f1": 0.800983717636363,
+      "n_subjects": 10,
+      "n_test": 6085
+    },
+    {
+      "checkpoint": "04-06-2026_16:30:21tmp_fold4.pt",
+      "fold": 4,
+      "fold_macro_f1": 0.7211295418806876,
+      "n_subjects": 10,
+      "n_test": 6068
+    }
+  ],
+  "model": "isplinception",
+  "n_subject_evals": 50,
+  "num_splits": 5,
+  "seed": 42,
+  "subjectwise_macro_f1_mean": 0.7388314084067144,
+  "subjectwise_macro_f1_std": 0.1381569548955328,
+  "test_size": 0.2
+}

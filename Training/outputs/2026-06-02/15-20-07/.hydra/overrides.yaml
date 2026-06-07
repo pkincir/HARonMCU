@@ -1,0 +1,10 @@
+- data=wisdm_10s
+- evaluation=all
+- gpu=-1
+- evaluation.num_workers=0
+- evaluation.load_weights=false
+- evaluation.evaluation_name=teacher_scratch_pat15
+- evaluation.patience=15
+- data.data_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/dataset/downstream/wisdm_30hz_clean
+- model_path=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/model_check_point/wisdm_teacher_scratch_pat15.pt
+- report_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/

@@ -1,0 +1,14 @@
+Waiting...
+
+*** CNN Inference Test har-resnet-scratch-fold0 ***
+
+*** PASS ***
+
+Approximate inference time: 1891 us
+
+Classification results:
+[   2240] -> Class 0: 0.4%
+[-143488] -> Class 1: 0.0%
+[  -9348] -> Class 2: 0.4%
+[-113740] -> Class 3: 0.0%
+[ 129128] -> Class 4: 99.2%

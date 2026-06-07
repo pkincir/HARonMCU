@@ -1,0 +1,142 @@
+2026-06-06 14:06:13,296 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4___2026.06.06-140613.log
+2026-06-06 14:06:13,297 - Configuring device: MAX78000, simulate=False.
+2026-06-06 14:06:13,364 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/pretrained/har_adl_final_small_kd_fold4.pth.tar
+2026-06-06 14:06:13,367 - => Checkpoint contents:
++------------+--------+--------------+
+| Key        | Type   | Value        |
+|------------+--------+--------------|
+| arch       | str    | ai85harsmall |
+| epoch      | int    | 0            |
+| extras     | dict   |              |
+| state_dict | dict   |              |
++------------+--------+--------------+
+
+2026-06-06 14:06:13,367 - => Checkpoint['extras'] contents:
++-----------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Key       | Type   | Value                                                                                                                                                                                                                                                                                                                  |
+|-----------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| best_top1 | float  | 0.0                                                                                                                                                                                                                                                                                                                    |
+| note      | str    | Ported from /Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/checkpoints/distill_pelin_adl/distill_small_teacherresnetv1_sai8x_trraw_aug_cv-loso_val-m1-fbf2_T2.0_a0.5_seed42_04-06-2026_15-34-46_adl_offline_aug_kd_fold4_m2.pt via port_har_checkpoint.py; first-conv-scale=1.0 |
++-----------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+2026-06-06 14:06:13,367 - Warning: compression schedule data does not exist in the checkpoint
+2026-06-06 14:06:13,435 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/pretrained/har_adl_final_small_kd_fold4.pth.tar'
+2026-06-06 14:06:13,457 - Optimizer Type: <class 'torch.optim.adam.Adam'>
+2026-06-06 14:06:13,457 - Optimizer Args: {'lr': 1e-05, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None}
+2026-06-06 14:06:13,468 - torch.compile() not available, using "eager" mode
+2026-06-06 14:06:13,468 - Dataset sizes:
+	training=474
+	validation=110
+	test=51
+2026-06-06 14:06:13,468 - 
+
+2026-06-06 14:06:13,468 - Training epoch: 474 samples (50 per mini-batch, world size: 1)
+2026-06-06 14:06:14,653 - Epoch: [0][   10/   10]    Overall Loss 0.270062    Objective Loss 0.270062    Top1 93.243243    LR 0.000010    Time 0.118392    
+2026-06-06 14:06:14,653 - --- validate (epoch=0)-----------
+2026-06-06 14:06:14,653 - 110 samples (50 per mini-batch)
+2026-06-06 14:06:14,808 - Epoch: [0][    3/    3]    Loss 0.331478    Top1 92.727273    
+2026-06-06 14:06:14,808 - ==> Top1: 92.727    Loss: 0.331
+
+2026-06-06 14:06:14,809 - ==> Confusion:
+[[ 3  0  1  0  2]
+ [ 0  8  0  2  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  1 72]]
+
+2026-06-06 14:06:14,877 - ==> Best [Val Loss: 0.331   Top1: 92.727   Params: 73504 on epoch: 0]
+2026-06-06 14:06:14,877 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4_checkpoint.pth.tar
+2026-06-06 14:06:14,933 - 
+
+2026-06-06 14:06:14,933 - Training epoch: 474 samples (50 per mini-batch, world size: 1)
+2026-06-06 14:06:15,225 - Epoch: [1][   10/   10]    Overall Loss 0.263134    Objective Loss 0.263134    Top1 95.945946    LR 0.000010    Time 0.029226    
+2026-06-06 14:06:15,226 - --- validate (epoch=1)-----------
+2026-06-06 14:06:15,226 - 110 samples (50 per mini-batch)
+2026-06-06 14:06:15,269 - Epoch: [1][    3/    3]    Loss 0.290426    Top1 90.909091    
+2026-06-06 14:06:15,269 - ==> Top1: 90.909    Loss: 0.290
+
+2026-06-06 14:06:15,269 - ==> Confusion:
+[[ 3  0  1  0  2]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  2 71]]
+
+2026-06-06 14:06:15,274 - ==> Best [Val Loss: 0.290   Top1: 90.909   Params: 73504 on epoch: 1]
+2026-06-06 14:06:15,274 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4_checkpoint.pth.tar
+2026-06-06 14:06:15,334 - Initiating quantization aware training (QAT)...
+2026-06-06 14:06:15,380 - Collecting statistics for quantization aware training (QAT)...
+2026-06-06 14:06:15,816 - 
+
+2026-06-06 14:06:15,816 - Training epoch: 474 samples (50 per mini-batch, world size: 1)
+2026-06-06 14:06:16,928 - Epoch: [2][   10/   10]    Overall Loss 0.191061    Objective Loss 0.191061    Top1 97.297297    LR 0.000010    Time 0.111159    
+2026-06-06 14:06:16,929 - --- validate (epoch=2)-----------
+2026-06-06 14:06:16,929 - 110 samples (50 per mini-batch)
+2026-06-06 14:06:17,112 - Epoch: [2][    3/    3]    Loss 0.672017    Top1 90.000000    
+2026-06-06 14:06:17,113 - ==> Top1: 90.000    Loss: 0.672
+
+2026-06-06 14:06:17,113 - ==> Confusion:
+[[ 3  0  1  0  2]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  1 72]]
+
+2026-06-06 14:06:17,118 - ==> Best [Val Loss: 0.672   Top1: 90.000   Params: 73504 on epoch: 2]
+2026-06-06 14:06:17,118 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4_qat_checkpoint.pth.tar
+2026-06-06 14:06:17,163 - --- test (ckpt) ---------------------
+2026-06-06 14:06:17,163 - 51 samples (50 per mini-batch)
+2026-06-06 14:06:17,475 - Test: [    2/    2]    Loss 0.717572    Top1 80.392157    
+2026-06-06 14:06:17,475 - ==> Top1: 80.392    Loss: 0.718
+
+2026-06-06 14:06:17,475 - ==> Confusion:
+[[ 1  0  0  0  8]
+ [ 0  4  0  0  0]
+ [ 0  2  6  0  0]
+ [ 0  0  0  1  0]
+ [ 0  0  0  0 29]]
+
+2026-06-06 14:06:17,475 - --- test (best) ---------------------
+2026-06-06 14:06:17,476 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4_qat_best.pth.tar
+2026-06-06 14:06:17,480 - => Checkpoint contents:
++----------------------+-------------+--------------+
+| Key                  | Type        | Value        |
+|----------------------+-------------+--------------|
+| arch                 | str         | ai85harsmall |
+| compression_sched    | dict        |              |
+| epoch                | int         | 2            |
+| extras               | dict        |              |
+| optimizer_state_dict | dict        |              |
+| optimizer_type       | type        | Adam         |
+| state_dict           | OrderedDict |              |
++----------------------+-------------+--------------+
+
+2026-06-06 14:06:17,481 - => Checkpoint['extras'] contents:
++------------------+--------+--------------------+
+| Key              | Type   | Value              |
+|------------------+--------+--------------------|
+| best_epoch       | int    | 2                  |
+| best_mAP         | int    | 0                  |
+| best_top1        | float  | 90.0               |
+| best_val_loss    | float  | 0.6720167795817057 |
+| current_mAP      | int    | 0                  |
+| current_top1     | float  | 90.0               |
+| current_val_loss | float  | 0.6720167795817057 |
+| select_best_by   | str    | val_loss           |
++------------------+--------+--------------------+
+
+2026-06-06 14:06:17,481 - Loaded compression schedule from checkpoint (epoch 2)
+2026-06-06 14:06:17,541 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4_qat_best.pth.tar'
+2026-06-06 14:06:17,541 - 51 samples (50 per mini-batch)
+2026-06-06 14:06:17,590 - Test: [    2/    2]    Loss 0.717572    Top1 80.392157    
+2026-06-06 14:06:17,590 - ==> Top1: 80.392    Loss: 0.718
+
+2026-06-06 14:06:17,590 - ==> Confusion:
+[[ 1  0  0  0  8]
+ [ 0  4  0  0  0]
+ [ 0  2  6  0  0]
+ [ 0  0  0  1  0]
+ [ 0  0  0  0 29]]
+
+2026-06-06 14:06:17,590 - 
+2026-06-06 14:06:17,591 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final_minqat/logs/adl_final_minqat_small_kd_fold4___2026.06.06-140613/adl_final_minqat_small_kd_fold4___2026.06.06-140613.log

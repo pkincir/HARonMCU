@@ -1,0 +1,3 @@
+model,subjectwise_f1_mean,subjectwise_f1_std,rows
+harnet10_scratch_pat15_report,0.6820026552521645,0.12441535281864258,50
+isplinception_b256_predictions,0.700881077388158,0.1255671118670885,50

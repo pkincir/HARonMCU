@@ -1,0 +1,6 @@
+// This file was @generated automatically
+
+#define SAMPLE_OUTPUT { \
+  0x50400000, 0xffffffff, 0x00000004, 0xffffbc2c, 0x0000061e, 0x000011be, 0x00000976, 0x50408000, \
+  0xffffffff, 0x00000001, 0xffffcf8d, 0x00000000 \
+}

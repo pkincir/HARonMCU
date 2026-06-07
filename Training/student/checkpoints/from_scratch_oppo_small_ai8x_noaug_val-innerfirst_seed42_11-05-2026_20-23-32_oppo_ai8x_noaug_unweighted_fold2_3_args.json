@@ -1,0 +1,56 @@
+{
+  "args": {
+    "batch_size": 50,
+    "channel_axis": "auto",
+    "ckpt_dir": "student/checkpoints",
+    "class_weighting": "none",
+    "data_root": "../dataset/downstream/oppo_33hz_w10_o5",
+    "dataset_name": "oppo",
+    "device": "auto",
+    "input_range_g": null,
+    "input_scale": "ai8x",
+    "lr": 0.001,
+    "model": "small",
+    "no_augmentation": true,
+    "num_epoch": 200,
+    "num_workers": 4,
+    "patience": 5,
+    "report_dir": "reports",
+    "run_label": "oppo_ai8x_noaug_unweighted",
+    "seed": 42,
+    "val_fallback_subject": "f2",
+    "val_policy": "inner-first",
+    "val_subject": "m1",
+    "weight_decay": 0.0001
+  },
+  "checkpoint_path": "student/checkpoints/from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted_fold2_3.pt",
+  "classes": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "confusion_path": "reports/from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted_confusion.json",
+  "dataset_name": "oppo",
+  "fold": 2,
+  "history_path": "student/checkpoints/from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted_fold2_3_history.csv",
+  "input_range_g": 3.0,
+  "input_shape": [
+    3882,
+    3,
+    330
+  ],
+  "n_test": 1125,
+  "n_train": 1949,
+  "n_val": 808,
+  "predictions_path": "reports/from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted_predictions.csv",
+  "report_path": "reports/from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted.csv",
+  "run_tag": "from_scratch_oppo_small_ai8x_noaug_val-innerfirst_seed42_11-05-2026_20-23-32_oppo_ai8x_noaug_unweighted",
+  "script": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/train_from_scratch.py",
+  "test_subject": "3",
+  "train_subjects": [
+    "2",
+    "4"
+  ],
+  "val_subject": "1"
+}

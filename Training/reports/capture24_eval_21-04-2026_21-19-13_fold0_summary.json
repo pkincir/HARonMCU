@@ -1,0 +1,20 @@
+{
+  "checkpoint": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/21-04-2026_21:19:13tmp.pt",
+  "fold": 0,
+  "label_mapping": {
+    "light": 0,
+    "moderate-vigorous": 1,
+    "sedentary": 2,
+    "sleep": 3
+  },
+  "test_windows": 183563,
+  "test_subjects": 31,
+  "subject_f1_mean": 0.7158855248841006,
+  "subject_f1_std": 0.10154521647336816,
+  "subject_kappa_mean": 0.7001142339110209,
+  "subject_kappa_std": 0.10190754353112962,
+  "overall_macro_f1": 0.7656842679711603,
+  "overall_accuracy": 0.8100706569406688,
+  "elapsed_sec": 85.55,
+  "report_csv": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/capture24_eval_21-04-2026_21-19-13_fold0_subject_scores.csv"
+}

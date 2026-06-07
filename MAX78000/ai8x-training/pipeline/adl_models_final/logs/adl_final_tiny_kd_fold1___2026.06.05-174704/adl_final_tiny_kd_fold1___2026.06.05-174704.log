@@ -1,0 +1,1165 @@
+2026-06-05 17:47:04,471 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1___2026.06.05-174704.log
+2026-06-05 17:47:04,471 - Configuring device: MAX78000, simulate=False.
+2026-06-05 17:47:04,542 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/pretrained/har_adl_final_tiny_kd_fold1.pth.tar
+2026-06-05 17:47:04,544 - => Checkpoint contents:
++------------+--------+-------------+
+| Key        | Type   | Value       |
+|------------+--------+-------------|
+| arch       | str    | ai85hartiny |
+| epoch      | int    | 0           |
+| extras     | dict   |             |
+| state_dict | dict   |             |
++------------+--------+-------------+
+
+2026-06-05 17:47:04,544 - => Checkpoint['extras'] contents:
++-----------+--------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Key       | Type   | Value                                                                                                                                                                                                                                                                                                                 |
+|-----------+--------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| best_top1 | float  | 0.0                                                                                                                                                                                                                                                                                                                   |
+| note      | str    | Ported from /Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/checkpoints/distill_pelin_adl/distill_tiny_teacherresnetv1_sai8x_trraw_aug_cv-loso_val-m1-fbf2_T2.0_a0.5_seed42_04-06-2026_16-29-18_adl_offline_aug_kd_fold1_f2.pt via port_har_checkpoint.py; first-conv-scale=1.0 |
++-----------+--------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+2026-06-05 17:47:04,544 - Warning: compression schedule data does not exist in the checkpoint
+2026-06-05 17:47:04,588 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/pretrained/har_adl_final_tiny_kd_fold1.pth.tar'
+2026-06-05 17:47:04,603 - Optimizer Type: <class 'torch.optim.adam.Adam'>
+2026-06-05 17:47:04,603 - Optimizer Args: {'lr': 0.0001, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None}
+2026-06-05 17:47:04,611 - torch.compile() not available, using "eager" mode
+2026-06-05 17:47:04,611 - Dataset sizes:
+	training=467
+	validation=110
+	test=58
+2026-06-05 17:47:04,611 - 
+
+2026-06-05 17:47:04,611 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:05,387 - Epoch: [0][   10/   10]    Overall Loss 0.647748    Objective Loss 0.647748    Top1 71.641791    LR 0.000100    Time 0.077471    
+2026-06-05 17:47:05,387 - --- validate (epoch=0)-----------
+2026-06-05 17:47:05,387 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:05,500 - Epoch: [0][    3/    3]    Loss 0.482576    Top1 83.636364    
+2026-06-05 17:47:05,500 - ==> Top1: 83.636    Loss: 0.483
+
+2026-06-05 17:47:05,500 - ==> Confusion:
+[[ 4  0  0  0  2]
+ [ 0 10  0  0  0]
+ [ 0  0  7  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  3  1 71]]
+
+2026-06-05 17:47:05,542 - ==> Best [Top1: 83.636   Params: 9104 on epoch: 0]
+2026-06-05 17:47:05,542 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_checkpoint.pth.tar
+2026-06-05 17:47:05,579 - 
+
+2026-06-05 17:47:05,579 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:05,745 - Epoch: [1][   10/   10]    Overall Loss 0.617462    Objective Loss 0.617462    Top1 71.641791    LR 0.000100    Time 0.016534    
+2026-06-05 17:47:05,745 - --- validate (epoch=1)-----------
+2026-06-05 17:47:05,745 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:05,770 - Epoch: [1][    3/    3]    Loss 0.539525    Top1 82.727273    
+2026-06-05 17:47:05,770 - ==> Top1: 82.727    Loss: 0.540
+
+2026-06-05 17:47:05,770 - ==> Confusion:
+[[ 4  0  0  0  2]
+ [ 0 10  0  0  0]
+ [ 0  0  7  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  4  1 70]]
+
+2026-06-05 17:47:05,773 - ==> Best [Top1: 83.636   Params: 9104 on epoch: 0]
+2026-06-05 17:47:05,773 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_checkpoint.pth.tar
+2026-06-05 17:47:05,808 - Initiating quantization aware training (QAT)...
+2026-06-05 17:47:05,842 - Collecting statistics for quantization aware training (QAT)...
+2026-06-05 17:47:06,134 - 
+
+2026-06-05 17:47:06,135 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:06,987 - Epoch: [2][   10/   10]    Overall Loss 0.638040    Objective Loss 0.638040    Top1 79.104478    LR 0.000100    Time 0.085158    
+2026-06-05 17:47:06,987 - --- validate (epoch=2)-----------
+2026-06-05 17:47:06,987 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:07,147 - Epoch: [2][    3/    3]    Loss 0.411482    Top1 85.454545    
+2026-06-05 17:47:07,148 - ==> Top1: 85.455    Loss: 0.411
+
+2026-06-05 17:47:07,148 - ==> Confusion:
+[[ 5  0  0  0  1]
+ [ 0  9  0  1  0]
+ [ 0  0  7  0  0]
+ [ 0 11  0  1  0]
+ [ 0  0  3  0 72]]
+
+2026-06-05 17:47:07,151 - ==> Best [Top1: 85.455   Params: 9104 on epoch: 2]
+2026-06-05 17:47:07,151 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:07,180 - 
+
+2026-06-05 17:47:07,180 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:07,397 - Epoch: [3][   10/   10]    Overall Loss 0.479020    Objective Loss 0.479020    Top1 83.582090    LR 0.000100    Time 0.021660    
+2026-06-05 17:47:07,397 - --- validate (epoch=3)-----------
+2026-06-05 17:47:07,397 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:07,438 - Epoch: [3][    3/    3]    Loss 0.313757    Top1 87.272727    
+2026-06-05 17:47:07,438 - ==> Top1: 87.273    Loss: 0.314
+
+2026-06-05 17:47:07,439 - ==> Confusion:
+[[ 5  0  0  0  1]
+ [ 0  7  1  2  0]
+ [ 0  0  7  0  0]
+ [ 0  7  0  5  0]
+ [ 0  0  3  0 72]]
+
+2026-06-05 17:47:07,441 - ==> Best [Top1: 87.273   Params: 9104 on epoch: 3]
+2026-06-05 17:47:07,441 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:07,469 - 
+
+2026-06-05 17:47:07,469 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:07,696 - Epoch: [4][   10/   10]    Overall Loss 0.447820    Objective Loss 0.447820    Top1 85.074627    LR 0.000100    Time 0.022577    
+2026-06-05 17:47:07,696 - --- validate (epoch=4)-----------
+2026-06-05 17:47:07,696 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:07,738 - Epoch: [4][    3/    3]    Loss 0.348016    Top1 82.727273    
+2026-06-05 17:47:07,738 - ==> Top1: 82.727    Loss: 0.348
+
+2026-06-05 17:47:07,738 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  2  3  0]
+ [ 0  0  7  0  0]
+ [ 0  6  2  4  0]
+ [ 1  0  5  0 69]]
+
+2026-06-05 17:47:07,740 - ==> Best [Top1: 87.273   Params: 9104 on epoch: 3]
+2026-06-05 17:47:07,741 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:07,768 - 
+
+2026-06-05 17:47:07,768 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:07,987 - Epoch: [5][   10/   10]    Overall Loss 0.452550    Objective Loss 0.452550    Top1 85.074627    LR 0.000100    Time 0.021823    
+2026-06-05 17:47:07,987 - --- validate (epoch=5)-----------
+2026-06-05 17:47:07,987 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:08,027 - Epoch: [5][    3/    3]    Loss 0.342176    Top1 86.363636    
+2026-06-05 17:47:08,027 - ==> Top1: 86.364    Loss: 0.342
+
+2026-06-05 17:47:08,027 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  3  1  8  0]
+ [ 0  0  6  0 69]]
+
+2026-06-05 17:47:08,029 - ==> Best [Top1: 87.273   Params: 9104 on epoch: 3]
+2026-06-05 17:47:08,030 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:08,056 - 
+
+2026-06-05 17:47:08,056 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:08,275 - Epoch: [6][   10/   10]    Overall Loss 0.414392    Objective Loss 0.414392    Top1 83.582090    LR 0.000100    Time 0.021883    
+2026-06-05 17:47:08,276 - --- validate (epoch=6)-----------
+2026-06-05 17:47:08,276 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:08,315 - Epoch: [6][    3/    3]    Loss 0.344762    Top1 87.272727    
+2026-06-05 17:47:08,315 - ==> Top1: 87.273    Loss: 0.345
+
+2026-06-05 17:47:08,315 - ==> Confusion:
+[[ 5  0  0  0  1]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  3  0  9  0]
+ [ 0  0  5  0 70]]
+
+2026-06-05 17:47:08,318 - ==> Best [Top1: 87.273   Params: 9104 on epoch: 6]
+2026-06-05 17:47:08,318 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:08,344 - 
+
+2026-06-05 17:47:08,344 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:08,561 - Epoch: [7][   10/   10]    Overall Loss 0.389960    Objective Loss 0.389960    Top1 92.537313    LR 0.000100    Time 0.021588    
+2026-06-05 17:47:08,561 - --- validate (epoch=7)-----------
+2026-06-05 17:47:08,561 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:08,601 - Epoch: [7][    3/    3]    Loss 0.331697    Top1 89.090909    
+2026-06-05 17:47:08,601 - ==> Top1: 89.091    Loss: 0.332
+
+2026-06-05 17:47:08,602 - ==> Confusion:
+[[ 5  0  0  0  1]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  1  0 11  0]
+ [ 0  0  5  0 70]]
+
+2026-06-05 17:47:08,604 - ==> Best [Top1: 89.091   Params: 9104 on epoch: 7]
+2026-06-05 17:47:08,604 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:08,629 - 
+
+2026-06-05 17:47:08,630 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:08,844 - Epoch: [8][   10/   10]    Overall Loss 0.381309    Objective Loss 0.381309    Top1 92.537313    LR 0.000100    Time 0.021369    
+2026-06-05 17:47:08,844 - --- validate (epoch=8)-----------
+2026-06-05 17:47:08,844 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:08,883 - Epoch: [8][    3/    3]    Loss 0.328561    Top1 90.909091    
+2026-06-05 17:47:08,883 - ==> Top1: 90.909    Loss: 0.329
+
+2026-06-05 17:47:08,883 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  5  0 70]]
+
+2026-06-05 17:47:08,886 - ==> Best [Top1: 90.909   Params: 9104 on epoch: 8]
+2026-06-05 17:47:08,886 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:08,914 - 
+
+2026-06-05 17:47:08,914 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:09,131 - Epoch: [9][   10/   10]    Overall Loss 0.387521    Objective Loss 0.387521    Top1 89.552239    LR 0.000100    Time 0.021646    
+2026-06-05 17:47:09,131 - --- validate (epoch=9)-----------
+2026-06-05 17:47:09,131 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:09,173 - Epoch: [9][    3/    3]    Loss 0.264339    Top1 90.909091    
+2026-06-05 17:47:09,173 - ==> Top1: 90.909    Loss: 0.264
+
+2026-06-05 17:47:09,173 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  5  0 70]]
+
+2026-06-05 17:47:09,176 - ==> Best [Top1: 90.909   Params: 9104 on epoch: 9]
+2026-06-05 17:47:09,176 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:09,202 - 
+
+2026-06-05 17:47:09,202 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:09,417 - Epoch: [10][   10/   10]    Overall Loss 0.374946    Objective Loss 0.374946    Top1 94.029851    LR 0.000100    Time 0.021389    
+2026-06-05 17:47:09,417 - --- validate (epoch=10)-----------
+2026-06-05 17:47:09,417 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:09,457 - Epoch: [10][    3/    3]    Loss 0.296869    Top1 91.818182    
+2026-06-05 17:47:09,457 - ==> Top1: 91.818    Loss: 0.297
+
+2026-06-05 17:47:09,458 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:09,460 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 10]
+2026-06-05 17:47:09,460 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:09,489 - 
+
+2026-06-05 17:47:09,489 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:09,705 - Epoch: [11][   10/   10]    Overall Loss 0.347084    Objective Loss 0.347084    Top1 94.029851    LR 0.000100    Time 0.021576    
+2026-06-05 17:47:09,705 - --- validate (epoch=11)-----------
+2026-06-05 17:47:09,705 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:09,745 - Epoch: [11][    3/    3]    Loss 0.278077    Top1 91.818182    
+2026-06-05 17:47:09,745 - ==> Top1: 91.818    Loss: 0.278
+
+2026-06-05 17:47:09,745 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:09,748 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 11]
+2026-06-05 17:47:09,748 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:09,776 - 
+
+2026-06-05 17:47:09,776 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:09,995 - Epoch: [12][   10/   10]    Overall Loss 0.336791    Objective Loss 0.336791    Top1 89.552239    LR 0.000100    Time 0.021894    
+2026-06-05 17:47:09,995 - --- validate (epoch=12)-----------
+2026-06-05 17:47:09,995 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:10,034 - Epoch: [12][    3/    3]    Loss 0.251953    Top1 91.818182    
+2026-06-05 17:47:10,034 - ==> Top1: 91.818    Loss: 0.252
+
+2026-06-05 17:47:10,035 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:10,037 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 12]
+2026-06-05 17:47:10,037 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:10,065 - 
+
+2026-06-05 17:47:10,065 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:10,277 - Epoch: [13][   10/   10]    Overall Loss 0.327304    Objective Loss 0.327304    Top1 89.552239    LR 0.000100    Time 0.021206    
+2026-06-05 17:47:10,277 - --- validate (epoch=13)-----------
+2026-06-05 17:47:10,277 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:10,318 - Epoch: [13][    3/    3]    Loss 0.267236    Top1 91.818182    
+2026-06-05 17:47:10,319 - ==> Top1: 91.818    Loss: 0.267
+
+2026-06-05 17:47:10,319 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:10,321 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 13]
+2026-06-05 17:47:10,321 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:10,349 - 
+
+2026-06-05 17:47:10,349 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:10,566 - Epoch: [14][   10/   10]    Overall Loss 0.317191    Objective Loss 0.317191    Top1 91.044776    LR 0.000100    Time 0.021626    
+2026-06-05 17:47:10,566 - --- validate (epoch=14)-----------
+2026-06-05 17:47:10,566 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:10,606 - Epoch: [14][    3/    3]    Loss 0.276776    Top1 90.909091    
+2026-06-05 17:47:10,606 - ==> Top1: 90.909    Loss: 0.277
+
+2026-06-05 17:47:10,607 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  4  0 70]]
+
+2026-06-05 17:47:10,609 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 13]
+2026-06-05 17:47:10,609 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:10,636 - 
+
+2026-06-05 17:47:10,636 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:10,851 - Epoch: [15][   10/   10]    Overall Loss 0.308561    Objective Loss 0.308561    Top1 91.044776    LR 0.000100    Time 0.021513    
+2026-06-05 17:47:10,852 - --- validate (epoch=15)-----------
+2026-06-05 17:47:10,852 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:10,918 - Epoch: [15][    3/    3]    Loss 0.221202    Top1 91.818182    
+2026-06-05 17:47:10,918 - ==> Top1: 91.818    Loss: 0.221
+
+2026-06-05 17:47:10,919 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:10,921 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 15]
+2026-06-05 17:47:10,921 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:10,949 - 
+
+2026-06-05 17:47:10,950 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:11,163 - Epoch: [16][   10/   10]    Overall Loss 0.308196    Objective Loss 0.308196    Top1 95.522388    LR 0.000100    Time 0.021357    
+2026-06-05 17:47:11,164 - --- validate (epoch=16)-----------
+2026-06-05 17:47:11,164 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:11,205 - Epoch: [16][    3/    3]    Loss 0.270394    Top1 91.818182    
+2026-06-05 17:47:11,205 - ==> Top1: 91.818    Loss: 0.270
+
+2026-06-05 17:47:11,205 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:11,208 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 16]
+2026-06-05 17:47:11,208 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:11,236 - 
+
+2026-06-05 17:47:11,236 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:11,476 - Epoch: [17][   10/   10]    Overall Loss 0.310861    Objective Loss 0.310861    Top1 94.029851    LR 0.000100    Time 0.023950    
+2026-06-05 17:47:11,476 - --- validate (epoch=17)-----------
+2026-06-05 17:47:11,476 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:11,522 - Epoch: [17][    3/    3]    Loss 0.198124    Top1 91.818182    
+2026-06-05 17:47:11,522 - ==> Top1: 91.818    Loss: 0.198
+
+2026-06-05 17:47:11,523 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:11,525 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 17]
+2026-06-05 17:47:11,526 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:11,556 - 
+
+2026-06-05 17:47:11,556 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:11,783 - Epoch: [18][   10/   10]    Overall Loss 0.301950    Objective Loss 0.301950    Top1 92.537313    LR 0.000100    Time 0.022677    
+2026-06-05 17:47:11,783 - --- validate (epoch=18)-----------
+2026-06-05 17:47:11,783 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:11,826 - Epoch: [18][    3/    3]    Loss 0.250345    Top1 90.000000    
+2026-06-05 17:47:11,826 - ==> Top1: 90.000    Loss: 0.250
+
+2026-06-05 17:47:11,826 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  6  0 69]]
+
+2026-06-05 17:47:11,829 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 17]
+2026-06-05 17:47:11,829 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:11,857 - 
+
+2026-06-05 17:47:11,858 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:12,083 - Epoch: [19][   10/   10]    Overall Loss 0.315119    Objective Loss 0.315119    Top1 92.537313    LR 0.000100    Time 0.022506    
+2026-06-05 17:47:12,083 - --- validate (epoch=19)-----------
+2026-06-05 17:47:12,083 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:12,125 - Epoch: [19][    3/    3]    Loss 0.215995    Top1 91.818182    
+2026-06-05 17:47:12,125 - ==> Top1: 91.818    Loss: 0.216
+
+2026-06-05 17:47:12,125 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:12,128 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 19]
+2026-06-05 17:47:12,128 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:12,157 - 
+
+2026-06-05 17:47:12,158 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:12,379 - Epoch: [20][   10/   10]    Overall Loss 0.284451    Objective Loss 0.284451    Top1 88.059701    LR 0.000100    Time 0.022110    
+2026-06-05 17:47:12,379 - --- validate (epoch=20)-----------
+2026-06-05 17:47:12,379 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:12,420 - Epoch: [20][    3/    3]    Loss 0.273113    Top1 89.090909    
+2026-06-05 17:47:12,420 - ==> Top1: 89.091    Loss: 0.273
+
+2026-06-05 17:47:12,420 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  6  0 68]]
+
+2026-06-05 17:47:12,422 - ==> Best [Top1: 91.818   Params: 9104 on epoch: 19]
+2026-06-05 17:47:12,422 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:12,452 - 
+
+2026-06-05 17:47:12,452 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:12,668 - Epoch: [21][   10/   10]    Overall Loss 0.269680    Objective Loss 0.269680    Top1 94.029851    LR 0.000100    Time 0.021576    
+2026-06-05 17:47:12,668 - --- validate (epoch=21)-----------
+2026-06-05 17:47:12,668 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:12,708 - Epoch: [21][    3/    3]    Loss 0.246422    Top1 92.727273    
+2026-06-05 17:47:12,708 - ==> Top1: 92.727    Loss: 0.246
+
+2026-06-05 17:47:12,708 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:12,711 - ==> Best [Top1: 92.727   Params: 9104 on epoch: 21]
+2026-06-05 17:47:12,711 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:12,738 - 
+
+2026-06-05 17:47:12,738 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:12,957 - Epoch: [22][   10/   10]    Overall Loss 0.279105    Objective Loss 0.279105    Top1 95.522388    LR 0.000100    Time 0.021784    
+2026-06-05 17:47:12,957 - --- validate (epoch=22)-----------
+2026-06-05 17:47:12,957 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:12,996 - Epoch: [22][    3/    3]    Loss 0.237780    Top1 94.545455    
+2026-06-05 17:47:12,996 - ==> Top1: 94.545    Loss: 0.238
+
+2026-06-05 17:47:12,996 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:12,999 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:12,999 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:13,027 - 
+
+2026-06-05 17:47:13,027 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:13,246 - Epoch: [23][   10/   10]    Overall Loss 0.257554    Objective Loss 0.257554    Top1 97.014925    LR 0.000100    Time 0.021851    
+2026-06-05 17:47:13,246 - --- validate (epoch=23)-----------
+2026-06-05 17:47:13,246 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:13,286 - Epoch: [23][    3/    3]    Loss 0.259143    Top1 93.636364    
+2026-06-05 17:47:13,286 - ==> Top1: 93.636    Loss: 0.259
+
+2026-06-05 17:47:13,286 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:13,288 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:13,289 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:13,316 - 
+
+2026-06-05 17:47:13,316 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:13,534 - Epoch: [24][   10/   10]    Overall Loss 0.253018    Objective Loss 0.253018    Top1 97.014925    LR 0.000100    Time 0.021718    
+2026-06-05 17:47:13,534 - --- validate (epoch=24)-----------
+2026-06-05 17:47:13,534 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:13,573 - Epoch: [24][    3/    3]    Loss 0.285398    Top1 91.818182    
+2026-06-05 17:47:13,573 - ==> Top1: 91.818    Loss: 0.285
+
+2026-06-05 17:47:13,574 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  4  0 71]]
+
+2026-06-05 17:47:13,576 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:13,576 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:13,603 - 
+
+2026-06-05 17:47:13,603 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:13,819 - Epoch: [25][   10/   10]    Overall Loss 0.267764    Objective Loss 0.267764    Top1 91.044776    LR 0.000100    Time 0.021630    
+2026-06-05 17:47:13,820 - --- validate (epoch=25)-----------
+2026-06-05 17:47:13,820 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:13,859 - Epoch: [25][    3/    3]    Loss 0.219687    Top1 92.727273    
+2026-06-05 17:47:13,860 - ==> Top1: 92.727    Loss: 0.220
+
+2026-06-05 17:47:13,860 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  3  0 72]]
+
+2026-06-05 17:47:13,862 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:13,862 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:13,889 - 
+
+2026-06-05 17:47:13,890 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:14,103 - Epoch: [26][   10/   10]    Overall Loss 0.248899    Objective Loss 0.248899    Top1 97.014925    LR 0.000100    Time 0.021276    
+2026-06-05 17:47:14,103 - --- validate (epoch=26)-----------
+2026-06-05 17:47:14,103 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:14,144 - Epoch: [26][    3/    3]    Loss 0.205156    Top1 93.636364    
+2026-06-05 17:47:14,144 - ==> Top1: 93.636    Loss: 0.205
+
+2026-06-05 17:47:14,144 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:14,147 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:14,147 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:14,175 - 
+
+2026-06-05 17:47:14,175 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:14,403 - Epoch: [27][   10/   10]    Overall Loss 0.257837    Objective Loss 0.257837    Top1 92.537313    LR 0.000100    Time 0.022744    
+2026-06-05 17:47:14,403 - --- validate (epoch=27)-----------
+2026-06-05 17:47:14,403 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:14,444 - Epoch: [27][    3/    3]    Loss 0.256963    Top1 93.636364    
+2026-06-05 17:47:14,444 - ==> Top1: 93.636    Loss: 0.257
+
+2026-06-05 17:47:14,444 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  5  0  5  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:14,446 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 22]
+2026-06-05 17:47:14,447 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:14,474 - 
+
+2026-06-05 17:47:14,474 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:14,694 - Epoch: [28][   10/   10]    Overall Loss 0.237152    Objective Loss 0.237152    Top1 97.014925    LR 0.000100    Time 0.022003    
+2026-06-05 17:47:14,695 - --- validate (epoch=28)-----------
+2026-06-05 17:47:14,695 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:14,735 - Epoch: [28][    3/    3]    Loss 0.215336    Top1 94.545455    
+2026-06-05 17:47:14,736 - ==> Top1: 94.545    Loss: 0.215
+
+2026-06-05 17:47:14,736 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:14,738 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 28]
+2026-06-05 17:47:14,738 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:14,766 - 
+
+2026-06-05 17:47:14,766 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:14,985 - Epoch: [29][   10/   10]    Overall Loss 0.233277    Objective Loss 0.233277    Top1 91.044776    LR 0.000100    Time 0.021950    
+2026-06-05 17:47:14,986 - --- validate (epoch=29)-----------
+2026-06-05 17:47:14,986 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:15,026 - Epoch: [29][    3/    3]    Loss 0.230621    Top1 93.636364    
+2026-06-05 17:47:15,026 - ==> Top1: 93.636    Loss: 0.231
+
+2026-06-05 17:47:15,027 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  3  0 72]]
+
+2026-06-05 17:47:15,029 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 28]
+2026-06-05 17:47:15,029 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:15,057 - 
+
+2026-06-05 17:47:15,057 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:15,275 - Epoch: [30][   10/   10]    Overall Loss 0.235641    Objective Loss 0.235641    Top1 95.522388    LR 0.000100    Time 0.021798    
+2026-06-05 17:47:15,275 - --- validate (epoch=30)-----------
+2026-06-05 17:47:15,275 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:15,315 - Epoch: [30][    3/    3]    Loss 0.172220    Top1 93.636364    
+2026-06-05 17:47:15,316 - ==> Top1: 93.636    Loss: 0.172
+
+2026-06-05 17:47:15,316 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  3  0 72]]
+
+2026-06-05 17:47:15,318 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 28]
+2026-06-05 17:47:15,318 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:15,346 - 
+
+2026-06-05 17:47:15,346 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:15,561 - Epoch: [31][   10/   10]    Overall Loss 0.229394    Objective Loss 0.229394    Top1 92.537313    LR 0.000100    Time 0.021413    
+2026-06-05 17:47:15,561 - --- validate (epoch=31)-----------
+2026-06-05 17:47:15,561 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:15,601 - Epoch: [31][    3/    3]    Loss 0.210898    Top1 92.727273    
+2026-06-05 17:47:15,601 - ==> Top1: 92.727    Loss: 0.211
+
+2026-06-05 17:47:15,601 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  3  0 71]]
+
+2026-06-05 17:47:15,604 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 28]
+2026-06-05 17:47:15,604 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:15,631 - 
+
+2026-06-05 17:47:15,631 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:15,848 - Epoch: [32][   10/   10]    Overall Loss 0.231112    Objective Loss 0.231112    Top1 97.014925    LR 0.000100    Time 0.021649    
+2026-06-05 17:47:15,848 - --- validate (epoch=32)-----------
+2026-06-05 17:47:15,848 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:15,888 - Epoch: [32][    3/    3]    Loss 0.172582    Top1 93.636364    
+2026-06-05 17:47:15,888 - ==> Top1: 93.636    Loss: 0.173
+
+2026-06-05 17:47:15,888 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:15,891 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 28]
+2026-06-05 17:47:15,891 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:15,918 - 
+
+2026-06-05 17:47:15,918 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:16,135 - Epoch: [33][   10/   10]    Overall Loss 0.221291    Objective Loss 0.221291    Top1 98.507463    LR 0.000100    Time 0.021670    
+2026-06-05 17:47:16,135 - --- validate (epoch=33)-----------
+2026-06-05 17:47:16,135 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:16,176 - Epoch: [33][    3/    3]    Loss 0.160877    Top1 94.545455    
+2026-06-05 17:47:16,176 - ==> Top1: 94.545    Loss: 0.161
+
+2026-06-05 17:47:16,176 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:16,179 - ==> Best [Top1: 94.545   Params: 9104 on epoch: 33]
+2026-06-05 17:47:16,179 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:16,207 - 
+
+2026-06-05 17:47:16,207 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:16,442 - Epoch: [34][   10/   10]    Overall Loss 0.217266    Objective Loss 0.217266    Top1 95.522388    LR 0.000100    Time 0.023487    
+2026-06-05 17:47:16,443 - --- validate (epoch=34)-----------
+2026-06-05 17:47:16,443 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:16,483 - Epoch: [34][    3/    3]    Loss 0.177660    Top1 95.454545    
+2026-06-05 17:47:16,484 - ==> Top1: 95.455    Loss: 0.178
+
+2026-06-05 17:47:16,484 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:16,487 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 34]
+2026-06-05 17:47:16,487 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:16,516 - 
+
+2026-06-05 17:47:16,516 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:16,742 - Epoch: [35][   10/   10]    Overall Loss 0.204455    Objective Loss 0.204455    Top1 98.507463    LR 0.000100    Time 0.022557    
+2026-06-05 17:47:16,742 - --- validate (epoch=35)-----------
+2026-06-05 17:47:16,742 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:16,782 - Epoch: [35][    3/    3]    Loss 0.199625    Top1 95.454545    
+2026-06-05 17:47:16,782 - ==> Top1: 95.455    Loss: 0.200
+
+2026-06-05 17:47:16,783 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:16,785 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 35]
+2026-06-05 17:47:16,785 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:16,814 - 
+
+2026-06-05 17:47:16,814 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:17,032 - Epoch: [36][   10/   10]    Overall Loss 0.216097    Objective Loss 0.216097    Top1 94.029851    LR 0.000100    Time 0.021814    
+2026-06-05 17:47:17,032 - --- validate (epoch=36)-----------
+2026-06-05 17:47:17,032 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:17,073 - Epoch: [36][    3/    3]    Loss 0.170334    Top1 95.454545    
+2026-06-05 17:47:17,073 - ==> Top1: 95.455    Loss: 0.170
+
+2026-06-05 17:47:17,073 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:17,075 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 36]
+2026-06-05 17:47:17,076 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:17,104 - 
+
+2026-06-05 17:47:17,104 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:17,324 - Epoch: [37][   10/   10]    Overall Loss 0.212758    Objective Loss 0.212758    Top1 92.537313    LR 0.000100    Time 0.021922    
+2026-06-05 17:47:17,324 - --- validate (epoch=37)-----------
+2026-06-05 17:47:17,324 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:17,365 - Epoch: [37][    3/    3]    Loss 0.174140    Top1 95.454545    
+2026-06-05 17:47:17,365 - ==> Top1: 95.455    Loss: 0.174
+
+2026-06-05 17:47:17,365 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:17,368 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 37]
+2026-06-05 17:47:17,368 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:17,396 - 
+
+2026-06-05 17:47:17,396 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:17,614 - Epoch: [38][   10/   10]    Overall Loss 0.201946    Objective Loss 0.201946    Top1 97.014925    LR 0.000100    Time 0.021745    
+2026-06-05 17:47:17,614 - --- validate (epoch=38)-----------
+2026-06-05 17:47:17,615 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:17,655 - Epoch: [38][    3/    3]    Loss 0.227151    Top1 95.454545    
+2026-06-05 17:47:17,655 - ==> Top1: 95.455    Loss: 0.227
+
+2026-06-05 17:47:17,655 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:17,657 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 38]
+2026-06-05 17:47:17,658 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:17,685 - 
+
+2026-06-05 17:47:17,685 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:17,901 - Epoch: [39][   10/   10]    Overall Loss 0.196559    Objective Loss 0.196559    Top1 97.014925    LR 0.000100    Time 0.021593    
+2026-06-05 17:47:17,901 - --- validate (epoch=39)-----------
+2026-06-05 17:47:17,901 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:17,966 - Epoch: [39][    3/    3]    Loss 0.190391    Top1 95.454545    
+2026-06-05 17:47:17,967 - ==> Top1: 95.455    Loss: 0.190
+
+2026-06-05 17:47:17,967 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:17,969 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:17,969 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:17,997 - 
+
+2026-06-05 17:47:17,997 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:18,214 - Epoch: [40][   10/   10]    Overall Loss 0.203594    Objective Loss 0.203594    Top1 95.522388    LR 0.000100    Time 0.021639    
+2026-06-05 17:47:18,214 - --- validate (epoch=40)-----------
+2026-06-05 17:47:18,214 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:18,254 - Epoch: [40][    3/    3]    Loss 0.198991    Top1 93.636364    
+2026-06-05 17:47:18,255 - ==> Top1: 93.636    Loss: 0.199
+
+2026-06-05 17:47:18,255 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:18,257 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:18,257 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:18,284 - 
+
+2026-06-05 17:47:18,285 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:18,504 - Epoch: [41][   10/   10]    Overall Loss 0.185907    Objective Loss 0.185907    Top1 98.507463    LR 0.000100    Time 0.021880    
+2026-06-05 17:47:18,504 - --- validate (epoch=41)-----------
+2026-06-05 17:47:18,504 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:18,543 - Epoch: [41][    3/    3]    Loss 0.210561    Top1 93.636364    
+2026-06-05 17:47:18,543 - ==> Top1: 93.636    Loss: 0.211
+
+2026-06-05 17:47:18,543 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:18,546 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:18,546 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:18,573 - 
+
+2026-06-05 17:47:18,573 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:18,790 - Epoch: [42][   10/   10]    Overall Loss 0.189204    Objective Loss 0.189204    Top1 94.029851    LR 0.000100    Time 0.021726    
+2026-06-05 17:47:18,791 - --- validate (epoch=42)-----------
+2026-06-05 17:47:18,791 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:18,832 - Epoch: [42][    3/    3]    Loss 0.213739    Top1 93.636364    
+2026-06-05 17:47:18,832 - ==> Top1: 93.636    Loss: 0.214
+
+2026-06-05 17:47:18,832 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:18,835 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:18,835 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:18,863 - 
+
+2026-06-05 17:47:18,863 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:19,079 - Epoch: [43][   10/   10]    Overall Loss 0.185645    Objective Loss 0.185645    Top1 95.522388    LR 0.000100    Time 0.021563    
+2026-06-05 17:47:19,079 - --- validate (epoch=43)-----------
+2026-06-05 17:47:19,079 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:19,119 - Epoch: [43][    3/    3]    Loss 0.163927    Top1 93.636364    
+2026-06-05 17:47:19,120 - ==> Top1: 93.636    Loss: 0.164
+
+2026-06-05 17:47:19,120 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:19,122 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:19,122 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:19,149 - 
+
+2026-06-05 17:47:19,149 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:19,361 - Epoch: [44][   10/   10]    Overall Loss 0.174230    Objective Loss 0.174230    Top1 95.522388    LR 0.000100    Time 0.021158    
+2026-06-05 17:47:19,361 - --- validate (epoch=44)-----------
+2026-06-05 17:47:19,361 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:19,403 - Epoch: [44][    3/    3]    Loss 0.240120    Top1 93.636364    
+2026-06-05 17:47:19,403 - ==> Top1: 93.636    Loss: 0.240
+
+2026-06-05 17:47:19,403 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:19,405 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:19,405 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:19,433 - 
+
+2026-06-05 17:47:19,433 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:19,650 - Epoch: [45][   10/   10]    Overall Loss 0.192546    Objective Loss 0.192546    Top1 92.537313    LR 0.000100    Time 0.021651    
+2026-06-05 17:47:19,650 - --- validate (epoch=45)-----------
+2026-06-05 17:47:19,650 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:19,693 - Epoch: [45][    3/    3]    Loss 0.147198    Top1 93.636364    
+2026-06-05 17:47:19,693 - ==> Top1: 93.636    Loss: 0.147
+
+2026-06-05 17:47:19,693 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:19,696 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:19,696 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:19,722 - 
+
+2026-06-05 17:47:19,723 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:19,948 - Epoch: [46][   10/   10]    Overall Loss 0.167093    Objective Loss 0.167093    Top1 92.537313    LR 0.000100    Time 0.022499    
+2026-06-05 17:47:19,948 - --- validate (epoch=46)-----------
+2026-06-05 17:47:19,948 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:19,989 - Epoch: [46][    3/    3]    Loss 0.186014    Top1 92.727273    
+2026-06-05 17:47:19,989 - ==> Top1: 92.727    Loss: 0.186
+
+2026-06-05 17:47:19,989 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  3  0 70]]
+
+2026-06-05 17:47:19,992 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:19,992 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:20,019 - 
+
+2026-06-05 17:47:20,019 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:20,240 - Epoch: [47][   10/   10]    Overall Loss 0.173622    Objective Loss 0.173622    Top1 94.029851    LR 0.000100    Time 0.022096    
+2026-06-05 17:47:20,240 - --- validate (epoch=47)-----------
+2026-06-05 17:47:20,240 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:20,281 - Epoch: [47][    3/    3]    Loss 0.162787    Top1 93.636364    
+2026-06-05 17:47:20,281 - ==> Top1: 93.636    Loss: 0.163
+
+2026-06-05 17:47:20,281 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:20,284 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:20,284 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:20,311 - 
+
+2026-06-05 17:47:20,312 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:20,527 - Epoch: [48][   10/   10]    Overall Loss 0.172718    Objective Loss 0.172718    Top1 92.537313    LR 0.000100    Time 0.021536    
+2026-06-05 17:47:20,527 - --- validate (epoch=48)-----------
+2026-06-05 17:47:20,528 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:20,568 - Epoch: [48][    3/    3]    Loss 0.181165    Top1 93.636364    
+2026-06-05 17:47:20,569 - ==> Top1: 93.636    Loss: 0.181
+
+2026-06-05 17:47:20,569 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:20,572 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 39]
+2026-06-05 17:47:20,572 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:20,635 - 
+
+2026-06-05 17:47:20,635 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:20,849 - Epoch: [49][   10/   10]    Overall Loss 0.168977    Objective Loss 0.168977    Top1 97.014925    LR 0.000100    Time 0.021347    
+2026-06-05 17:47:20,849 - --- validate (epoch=49)-----------
+2026-06-05 17:47:20,849 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:20,890 - Epoch: [49][    3/    3]    Loss 0.159855    Top1 95.454545    
+2026-06-05 17:47:20,891 - ==> Top1: 95.455    Loss: 0.160
+
+2026-06-05 17:47:20,891 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  8  0  2  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:20,894 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:20,894 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:20,922 - 
+
+2026-06-05 17:47:20,922 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:21,138 - Epoch: [50][   10/   10]    Overall Loss 0.162565    Objective Loss 0.162565    Top1 94.029851    LR 0.000100    Time 0.021515    
+2026-06-05 17:47:21,138 - --- validate (epoch=50)-----------
+2026-06-05 17:47:21,138 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:21,178 - Epoch: [50][    3/    3]    Loss 0.172743    Top1 93.636364    
+2026-06-05 17:47:21,178 - ==> Top1: 93.636    Loss: 0.173
+
+2026-06-05 17:47:21,178 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:21,181 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:21,181 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:21,210 - 
+
+2026-06-05 17:47:21,210 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:21,448 - Epoch: [51][   10/   10]    Overall Loss 0.155202    Objective Loss 0.155202    Top1 92.537313    LR 0.000100    Time 0.023813    
+2026-06-05 17:47:21,449 - --- validate (epoch=51)-----------
+2026-06-05 17:47:21,449 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:21,493 - Epoch: [51][    3/    3]    Loss 0.156603    Top1 94.545455    
+2026-06-05 17:47:21,493 - ==> Top1: 94.545    Loss: 0.157
+
+2026-06-05 17:47:21,493 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:21,496 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:21,496 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:21,525 - 
+
+2026-06-05 17:47:21,525 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:21,753 - Epoch: [52][   10/   10]    Overall Loss 0.151461    Objective Loss 0.151461    Top1 97.014925    LR 0.000100    Time 0.022794    
+2026-06-05 17:47:21,754 - --- validate (epoch=52)-----------
+2026-06-05 17:47:21,754 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:21,795 - Epoch: [52][    3/    3]    Loss 0.204524    Top1 94.545455    
+2026-06-05 17:47:21,795 - ==> Top1: 94.545    Loss: 0.205
+
+2026-06-05 17:47:21,795 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:21,798 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:21,798 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:21,826 - 
+
+2026-06-05 17:47:21,827 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:22,046 - Epoch: [53][   10/   10]    Overall Loss 0.153362    Objective Loss 0.153362    Top1 95.522388    LR 0.000100    Time 0.021958    
+2026-06-05 17:47:22,047 - --- validate (epoch=53)-----------
+2026-06-05 17:47:22,047 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:22,088 - Epoch: [53][    3/    3]    Loss 0.162758    Top1 94.545455    
+2026-06-05 17:47:22,088 - ==> Top1: 94.545    Loss: 0.163
+
+2026-06-05 17:47:22,088 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:22,091 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:22,091 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:22,119 - 
+
+2026-06-05 17:47:22,119 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:22,335 - Epoch: [54][   10/   10]    Overall Loss 0.159908    Objective Loss 0.159908    Top1 97.014925    LR 0.000100    Time 0.021606    
+2026-06-05 17:47:22,336 - --- validate (epoch=54)-----------
+2026-06-05 17:47:22,336 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:22,376 - Epoch: [54][    3/    3]    Loss 0.175954    Top1 94.545455    
+2026-06-05 17:47:22,376 - ==> Top1: 94.545    Loss: 0.176
+
+2026-06-05 17:47:22,376 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  6  0  4  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 0  0  2  0 73]]
+
+2026-06-05 17:47:22,379 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:22,379 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:22,407 - 
+
+2026-06-05 17:47:22,407 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:22,626 - Epoch: [55][   10/   10]    Overall Loss 0.149798    Objective Loss 0.149798    Top1 97.014925    LR 0.000100    Time 0.021864    
+2026-06-05 17:47:22,627 - --- validate (epoch=55)-----------
+2026-06-05 17:47:22,627 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:22,667 - Epoch: [55][    3/    3]    Loss 0.182473    Top1 92.727273    
+2026-06-05 17:47:22,667 - ==> Top1: 92.727    Loss: 0.182
+
+2026-06-05 17:47:22,667 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  3  0 70]]
+
+2026-06-05 17:47:22,670 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:22,670 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:22,697 - 
+
+2026-06-05 17:47:22,697 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:22,908 - Epoch: [56][   10/   10]    Overall Loss 0.147008    Objective Loss 0.147008    Top1 97.014925    LR 0.000100    Time 0.021120    
+2026-06-05 17:47:22,909 - --- validate (epoch=56)-----------
+2026-06-05 17:47:22,909 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:22,949 - Epoch: [56][    3/    3]    Loss 0.195582    Top1 93.636364    
+2026-06-05 17:47:22,949 - ==> Top1: 93.636    Loss: 0.196
+
+2026-06-05 17:47:22,949 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:22,952 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:22,952 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:22,979 - 
+
+2026-06-05 17:47:22,979 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:23,196 - Epoch: [57][   10/   10]    Overall Loss 0.142253    Objective Loss 0.142253    Top1 95.522388    LR 0.000100    Time 0.021600    
+2026-06-05 17:47:23,196 - --- validate (epoch=57)-----------
+2026-06-05 17:47:23,196 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:23,236 - Epoch: [57][    3/    3]    Loss 0.167546    Top1 93.636364    
+2026-06-05 17:47:23,237 - ==> Top1: 93.636    Loss: 0.168
+
+2026-06-05 17:47:23,237 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 2  0  2  0 71]]
+
+2026-06-05 17:47:23,239 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:23,239 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:23,267 - 
+
+2026-06-05 17:47:23,267 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:23,488 - Epoch: [58][   10/   10]    Overall Loss 0.166164    Objective Loss 0.166164    Top1 94.029851    LR 0.000100    Time 0.022089    
+2026-06-05 17:47:23,489 - --- validate (epoch=58)-----------
+2026-06-05 17:47:23,489 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:23,531 - Epoch: [58][    3/    3]    Loss 0.163254    Top1 94.545455    
+2026-06-05 17:47:23,531 - ==> Top1: 94.545    Loss: 0.163
+
+2026-06-05 17:47:23,531 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:23,533 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:23,533 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:23,561 - 
+
+2026-06-05 17:47:23,561 - Training epoch: 467 samples (50 per mini-batch, world size: 1)
+2026-06-05 17:47:23,778 - Epoch: [59][   10/   10]    Overall Loss 0.148038    Objective Loss 0.148038    Top1 94.029851    LR 0.000100    Time 0.021586    
+2026-06-05 17:47:23,778 - --- validate (epoch=59)-----------
+2026-06-05 17:47:23,778 - 110 samples (50 per mini-batch)
+2026-06-05 17:47:23,818 - Epoch: [59][    3/    3]    Loss 0.123306    Top1 94.545455    
+2026-06-05 17:47:23,818 - ==> Top1: 94.545    Loss: 0.123
+
+2026-06-05 17:47:23,818 - ==> Confusion:
+[[ 6  0  0  0  0]
+ [ 0  7  0  3  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0 12  0]
+ [ 1  0  2  0 72]]
+
+2026-06-05 17:47:23,821 - ==> Best [Top1: 95.455   Params: 9104 on epoch: 49]
+2026-06-05 17:47:23,821 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_checkpoint.pth.tar
+2026-06-05 17:47:23,848 - --- test (ckpt) ---------------------
+2026-06-05 17:47:23,848 - 58 samples (50 per mini-batch)
+2026-06-05 17:47:24,026 - Test: [    2/    2]    Loss 0.425958    Top1 77.586207    
+2026-06-05 17:47:24,026 - ==> Top1: 77.586    Loss: 0.426
+
+2026-06-05 17:47:24,026 - ==> Confusion:
+[[ 2  0  0  0  4]
+ [ 0 16  0  3  0]
+ [ 0  1 11  3  1]
+ [ 0  0  0 12  0]
+ [ 0  0  0  1  4]]
+
+2026-06-05 17:47:24,027 - --- test (best) ---------------------
+2026-06-05 17:47:24,027 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_best.pth.tar
+2026-06-05 17:47:24,029 - => Checkpoint contents:
++----------------------+-------------+-------------+
+| Key                  | Type        | Value       |
+|----------------------+-------------+-------------|
+| arch                 | str         | ai85hartiny |
+| compression_sched    | dict        |             |
+| epoch                | int         | 49          |
+| extras               | dict        |             |
+| optimizer_state_dict | dict        |             |
+| optimizer_type       | type        | Adam        |
+| state_dict           | OrderedDict |             |
++----------------------+-------------+-------------+
+
+2026-06-05 17:47:24,029 - => Checkpoint['extras'] contents:
++--------------+--------+---------+
+| Key          | Type   |   Value |
+|--------------+--------+---------|
+| best_epoch   | int    | 49      |
+| best_mAP     | int    |  0      |
+| best_top1    | float  | 95.4545 |
+| current_mAP  | int    |  0      |
+| current_top1 | float  | 95.4545 |
++--------------+--------+---------+
+
+2026-06-05 17:47:24,029 - Loaded compression schedule from checkpoint (epoch 49)
+2026-06-05 17:47:24,067 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1_qat_best.pth.tar'
+2026-06-05 17:47:24,068 - 58 samples (50 per mini-batch)
+2026-06-05 17:47:24,097 - Test: [    2/    2]    Loss 0.564681    Top1 77.586207    
+2026-06-05 17:47:24,097 - ==> Top1: 77.586    Loss: 0.565
+
+2026-06-05 17:47:24,097 - ==> Confusion:
+[[ 2  0  0  0  4]
+ [ 0 16  0  3  0]
+ [ 0  1 11  3  1]
+ [ 0  0  0 12  0]
+ [ 0  0  0  1  4]]
+
+2026-06-05 17:47:24,097 - 
+2026-06-05 17:47:24,098 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/adl_models_final/logs/adl_final_tiny_kd_fold1___2026.06.05-174704/adl_final_tiny_kd_fold1___2026.06.05-174704.log

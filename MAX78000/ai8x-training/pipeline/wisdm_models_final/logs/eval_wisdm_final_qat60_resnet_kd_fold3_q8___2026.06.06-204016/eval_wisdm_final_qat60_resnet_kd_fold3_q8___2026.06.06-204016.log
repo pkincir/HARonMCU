@@ -1,0 +1,68 @@
+2026-06-06 20:40:16,790 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/eval_wisdm_final_qat60_resnet_kd_fold3_q8___2026.06.06-204016/eval_wisdm_final_qat60_resnet_kd_fold3_q8___2026.06.06-204016.log
+2026-06-06 20:40:16,790 - Configuring device: MAX78000, simulate=True.
+2026-06-06 20:40:16,944 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/trained/q8/har-wisdm-final-resnet-qat60-fold3-q8.pth.tar
+2026-06-06 20:40:16,948 - => Checkpoint contents:
++----------------------+-------------+---------------+
+| Key                  | Type        | Value         |
+|----------------------+-------------+---------------|
+| arch                 | str         | ai85harresnet |
+| compression_sched    | dict        |               |
+| epoch                | int         | 9             |
+| extras               | dict        |               |
+| optimizer_state_dict | dict        |               |
+| optimizer_type       | type        | Adam          |
+| state_dict           | OrderedDict |               |
++----------------------+-------------+---------------+
+
+2026-06-06 20:40:16,948 - => Checkpoint['extras'] contents:
++------------------+--------+--------------------+
+| Key              | Type   | Value              |
+|------------------+--------+--------------------|
+| best_epoch       | int    | 9                  |
+| best_mAP         | int    | 0                  |
+| best_top1        | float  | 68.50522193211488  |
+| best_val_loss    | float  | 1.2044290698343707 |
+| clipping_method  | str    | MAX_BIT_SHIFT      |
+| current_mAP      | int    | 0                  |
+| current_top1     | float  | 68.50522193211488  |
+| current_val_loss | float  | 1.2044290698343707 |
+| select_best_by   | str    | val_loss           |
++------------------+--------+--------------------+
+
+2026-06-06 20:40:16,951 - Loaded compression schedule from checkpoint (epoch 9)
+2026-06-06 20:40:17,007 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/trained/q8/har-wisdm-final-resnet-qat60-fold3-q8.pth.tar'
+2026-06-06 20:40:17,011 - Optimizer Type: <class 'torch.optim.sgd.SGD'>
+2026-06-06 20:40:17,011 - Optimizer Args: {'lr': 0.1, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.0001, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+2026-06-06 20:40:17,161 - torch.compile() not available, using "eager" mode
+2026-06-06 20:40:17,161 - Dataset sizes:
+	test=6085
+2026-06-06 20:40:17,161 - --- test (ckpt) ---------------------
+2026-06-06 20:40:17,161 - 6085 samples (256 per mini-batch)
+2026-06-06 20:40:17,483 - ==> Saving sample at index 10 to sample_wisdm_fold3.npy
+2026-06-06 20:40:17,786 - Test: [   10/   24]    Loss 0.461497    Top1 85.312500    Top5 98.984375    
+2026-06-06 20:40:18,127 - Test: [   20/   24]    Loss 0.465887    Top1 85.312500    Top5 98.789062    
+2026-06-06 20:40:18,422 - Test: [   24/   24]    Loss 0.479205    Top1 84.913722    Top5 98.668858    
+2026-06-06 20:40:18,422 - ==> Top1: 84.914    Top5: 98.669    Loss: 0.479
+
+2026-06-06 20:40:18,423 - ==> Confusion:
+[[329   1   0   0   0   0   0   2   0   0   0   0   1   0   0   0   0   0]
+ [  0 240   0   0   4   1   0   0  34  57   3   2   0   0   0   0   0   0]
+ [  8   0 328   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0]
+ [  1   0   0 334   0   2   0   0   0   0   0   0   0   0   0   0   0   0]
+ [  0  15   0   0 231   0   0   0   2  58   6   2   0  22   0   4   0   1]
+ [  0   1   0   0   0 320   1   2   5   2   1   1   1   2   0   0   0   0]
+ [  0   0   0   1   0   0 340   0   0   0   0   0   0   0   0   0   0   0]
+ [  6   0   0   2   1   5   4 291   1   1   0   0  28   2   0   0   1   0]
+ [  0  60   0   0   3   1   0   0 237  26   2  10   0   2   0   1   0   0]
+ [  0 122   0   0  13   0   0   1   6 162   5  16   0  13   0   0   0   0]
+ [  0   9   0   2   1   0   0   0  12   9 285   2   0   3   1   7   0   9]
+ [  1  14   0   0   4   1   0   0  55  23   0 225   0  13   0   0   0   1]
+ [  3   0   0   4   0   4   8   7   0   0   0   0 303   1   1   0   6   0]
+ [  0  10   0   4   1   0   0   0   0  11  59   0   0 246   1   1   0   6]
+ [  0   0   0   0   0   0   0   0   0   1   0   0   0   0 340   0   0   0]
+ [  0   1   0   1   0   0   0   0   2   0  21   0   0   0   0 309   0   2]
+ [  0   0   0   0   0   0   0   0   0   0   0   0  12   0   0   0 320   0]
+ [  0   3   0   0   0   0   0   0   0   0   2   0   0   0   0   4   0 327]]
+
+2026-06-06 20:40:18,424 - 
+2026-06-06 20:40:18,424 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/eval_wisdm_final_qat60_resnet_kd_fold3_q8___2026.06.06-204016/eval_wisdm_final_qat60_resnet_kd_fold3_q8___2026.06.06-204016.log

@@ -1,0 +1,12 @@
+---
+# QAT policy for HAR student warm-start runs.
+#
+# Use this when starting QAT from a ported ssl-wearables float checkpoint via
+# --exp-load-weights-from. The final deployment-aligned checkpoints were
+# trained with the ai8x input scale already, so port them with
+# --first-conv-scale 1.0. A short float warm-up is still useful before BN
+# folding/QAT statistics collection.
+#
+# For from-scratch training use policies/qat_policy_har.yaml (start_epoch: 30).
+start_epoch: 2
+weight_bits: 8

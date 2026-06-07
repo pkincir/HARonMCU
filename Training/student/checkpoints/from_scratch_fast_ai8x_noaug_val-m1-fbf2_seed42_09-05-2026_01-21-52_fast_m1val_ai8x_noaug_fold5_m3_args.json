@@ -1,0 +1,54 @@
+{
+  "args": {
+    "batch_size": 50,
+    "ckpt_dir": "student/checkpoints",
+    "data_root": "data/adl_30hz_clean",
+    "device": "auto",
+    "input_scale": "ai8x",
+    "lr": 0.001,
+    "model": "fast",
+    "no_augmentation": true,
+    "num_epoch": 200,
+    "num_workers": 0,
+    "patience": 15,
+    "report_dir": "reports",
+    "run_label": "fast_m1val_ai8x_noaug",
+    "seed": 42,
+    "val_fallback_subject": "f2",
+    "val_policy": "fixed-subject",
+    "val_subject": "m1",
+    "weight_decay": 0.0001
+  },
+  "checkpoint_path": "student/checkpoints/from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug_fold5_m3.pt",
+  "classes": [
+    "climb_stairs",
+    "drink_glass",
+    "getup_bed",
+    "pour_water",
+    "walk"
+  ],
+  "confusion_path": "reports/from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug_confusion.json",
+  "fold": 5,
+  "history_path": "student/checkpoints/from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug_fold5_m3_history.csv",
+  "input_shape": [
+    635,
+    3,
+    300
+  ],
+  "n_test": 61,
+  "n_train": 464,
+  "n_val": 110,
+  "predictions_path": "reports/from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug_predictions.csv",
+  "report_path": "reports/from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug.csv",
+  "run_tag": "from_scratch_fast_ai8x_noaug_val-m1-fbf2_seed42_09-05-2026_01-21-52_fast_m1val_ai8x_noaug",
+  "script": "/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/train_from_scratch.py",
+  "test_subject": "m3",
+  "train_subjects": [
+    "f1",
+    "f2",
+    "f3",
+    "m2",
+    "m4"
+  ],
+  "val_subject": "m1"
+}

@@ -1,0 +1,115 @@
+---
+# YAML template -- requires manual editing, particularly with regard to out_offset and processors
+# Generated for MAX78000 with input format CHW
+
+arch: ai85harsmall
+dataset: adl_fold4
+
+layers:
+  # Layer 0
+  - name: conv1_Conv_16  # conv1_Conv_16 fused with conv1.activate
+    # input shape: (3, 300)
+    data_format: CHW
+    processors: 0x0000000100010001
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 5
+    pad: 2
+    activate: Relu
+    # output shape: (32, 300)
+
+  # Layer 1
+  - name: conv2_Conv_15  # conv2_Conv_15 fused with conv2.activate
+    # input shape: (32, 300)
+    processors: 0xffffffff00000000
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 5
+    pad: 2
+    activate: Relu
+    # output shape: (32, 300)
+
+  # Layer 2
+  - name: conv3_Conv_15  # pool1.pool and conv3_Conv_15 fused with conv3.activate
+    # input shape: (32, 300)
+    processors: 0x00000000ffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 5
+    pad: 2
+    activate: Relu
+    max_pool: 2
+    pool_stride: 2
+    pool_dilation: [1, 1]
+    # output shape: (64, 150)
+
+  # Layer 3
+  - name: conv4_Conv_15  # conv4_Conv_15 fused with conv4.activate
+    # input shape: (64, 150)
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 5
+    pad: 2
+    activate: Relu
+    # output shape: (64, 150)
+
+  # Layer 4
+  - name: conv5_Conv_15  # pool2.pool and conv5_Conv_15 fused with conv5.activate
+    # input shape: (64, 150)
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    max_pool: 5
+    pool_stride: 5
+    pool_dilation: [1, 1]
+    # output shape: (64, 30)
+
+  # Layer 5
+  - name: conv6_Conv_15  # conv6_Conv_15 fused with conv6.activate
+    # input shape: (64, 30)
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    # output shape: (64, 30)
+
+  # Layer 6
+  - name: conv7_Conv_15  # pool3.pool and conv7_Conv_15 fused with conv7.activate
+    # input shape: (64, 30)
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    max_pool: 5
+    pool_stride: 5
+    pool_dilation: [1, 1]
+    # output shape: (64, 6)
+
+  # Layer 7
+  - name: gap_pool  # gap.pool
+    # input shape: (64, 6)
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: None
+    activate: None
+    avg_pool: [6, 1]
+    pool_stride: [6, 1]
+    # output shape: (64, 1)
+
+  # Layer 8
+  - name: fc_Gemm_11
+    # input shape: (64, 1)
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    output_width: 32
+    op: Linear
+    activate: None
+    # output shape: (5,)

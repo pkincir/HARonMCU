@@ -1,0 +1,6 @@
+- data=wisdm_10s
+- evaluation=all
+- evaluation.num_workers=0
+- data.data_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/dataset/downstream/wisdm_30hz_clean
+- evaluation.flip_net_path=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/model_check_point/mtl_best.mdl
+- report_root=/Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/reports/

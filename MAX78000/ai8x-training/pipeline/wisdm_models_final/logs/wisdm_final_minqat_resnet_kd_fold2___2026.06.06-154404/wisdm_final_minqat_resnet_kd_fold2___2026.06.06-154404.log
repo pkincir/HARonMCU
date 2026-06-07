@@ -1,0 +1,360 @@
+2026-06-06 15:44:04,459 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404.log
+2026-06-06 15:44:04,459 - Configuring device: MAX78000, simulate=False.
+2026-06-06 15:44:04,609 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/pretrained/har_wisdm_final_resnet_kd_fold2.pth.tar
+2026-06-06 15:44:04,613 - => Checkpoint contents:
++------------+--------+---------------+
+| Key        | Type   | Value         |
+|------------+--------+---------------|
+| arch       | str    | ai85harresnet |
+| epoch      | int    | 0             |
+| extras     | dict   |               |
+| state_dict | dict   |               |
++------------+--------+---------------+
+
+2026-06-06 15:44:04,613 - => Checkpoint['extras'] contents:
++-----------+--------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Key       | Type   | Value                                                                                                                                                                                                                                                                                                                                  |
+|-----------+--------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| best_top1 | float  | 0.0                                                                                                                                                                                                                                                                                                                                    |
+| note      | str    | Ported from /Users/berkay/Desktop/Class/MSc/ETHZ_S2/MLonMCU/MLonMCU/project/ssl-wearables/student/checkpoints/distill_resnet_sraw_trraw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_T4.0_a0.3_seed42_18-05-2026_21-18-07_wisdm_5fold_kd_T4_a0p3_warmup5_pat15_fold2_group2.pt via port_har_checkpoint.py; first-conv-scale=1.5 |
++-----------+--------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+2026-06-06 15:44:04,614 - Warning: compression schedule data does not exist in the checkpoint
+2026-06-06 15:44:04,720 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/pretrained/har_wisdm_final_resnet_kd_fold2.pth.tar'
+2026-06-06 15:44:04,747 - Optimizer Type: <class 'torch.optim.adam.Adam'>
+2026-06-06 15:44:04,747 - Optimizer Args: {'lr': 1e-05, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None}
+2026-06-06 15:44:05,046 - torch.compile() not available, using "eager" mode
+2026-06-06 15:44:05,046 - Dataset sizes:
+	training=18887
+	validation=3012
+	test=6097
+2026-06-06 15:44:05,046 - 
+
+2026-06-06 15:44:05,046 - Training epoch: 18887 samples (50 per mini-batch, world size: 1)
+2026-06-06 15:44:06,188 - Epoch: [0][   10/  378]    Overall Loss 0.953970    Objective Loss 0.953970                                        LR 0.000010    Time 0.114081    
+2026-06-06 15:44:06,533 - Epoch: [0][   20/  378]    Overall Loss 1.058198    Objective Loss 1.058198                                        LR 0.000010    Time 0.074253    
+2026-06-06 15:44:06,881 - Epoch: [0][   30/  378]    Overall Loss 1.034283    Objective Loss 1.034283                                        LR 0.000010    Time 0.061091    
+2026-06-06 15:44:07,224 - Epoch: [0][   40/  378]    Overall Loss 1.046975    Objective Loss 1.046975                                        LR 0.000010    Time 0.054390    
+2026-06-06 15:44:07,558 - Epoch: [0][   50/  378]    Overall Loss 1.035001    Objective Loss 1.035001                                        LR 0.000010    Time 0.050175    
+2026-06-06 15:44:07,939 - Epoch: [0][   60/  378]    Overall Loss 1.023784    Objective Loss 1.023784                                        LR 0.000010    Time 0.048159    
+2026-06-06 15:44:08,292 - Epoch: [0][   70/  378]    Overall Loss 1.016450    Objective Loss 1.016450                                        LR 0.000010    Time 0.046312    
+2026-06-06 15:44:08,639 - Epoch: [0][   80/  378]    Overall Loss 1.001671    Objective Loss 1.001671                                        LR 0.000010    Time 0.044861    
+2026-06-06 15:44:09,041 - Epoch: [0][   90/  378]    Overall Loss 1.001959    Objective Loss 1.001959                                        LR 0.000010    Time 0.044340    
+2026-06-06 15:44:09,389 - Epoch: [0][  100/  378]    Overall Loss 0.995722    Objective Loss 0.995722                                        LR 0.000010    Time 0.043384    
+2026-06-06 15:44:09,727 - Epoch: [0][  110/  378]    Overall Loss 0.990559    Objective Loss 0.990559                                        LR 0.000010    Time 0.042509    
+2026-06-06 15:44:10,067 - Epoch: [0][  120/  378]    Overall Loss 0.978350    Objective Loss 0.978350                                        LR 0.000010    Time 0.041793    
+2026-06-06 15:44:10,401 - Epoch: [0][  130/  378]    Overall Loss 0.977546    Objective Loss 0.977546                                        LR 0.000010    Time 0.041150    
+2026-06-06 15:44:10,731 - Epoch: [0][  140/  378]    Overall Loss 0.973157    Objective Loss 0.973157                                        LR 0.000010    Time 0.040567    
+2026-06-06 15:44:11,045 - Epoch: [0][  150/  378]    Overall Loss 0.965144    Objective Loss 0.965144                                        LR 0.000010    Time 0.039949    
+2026-06-06 15:44:11,364 - Epoch: [0][  160/  378]    Overall Loss 0.967029    Objective Loss 0.967029                                        LR 0.000010    Time 0.039446    
+2026-06-06 15:44:11,694 - Epoch: [0][  170/  378]    Overall Loss 0.958027    Objective Loss 0.958027                                        LR 0.000010    Time 0.039066    
+2026-06-06 15:44:12,021 - Epoch: [0][  180/  378]    Overall Loss 0.947808    Objective Loss 0.947808                                        LR 0.000010    Time 0.038708    
+2026-06-06 15:44:12,337 - Epoch: [0][  190/  378]    Overall Loss 0.942861    Objective Loss 0.942861                                        LR 0.000010    Time 0.038333    
+2026-06-06 15:44:12,682 - Epoch: [0][  200/  378]    Overall Loss 0.937476    Objective Loss 0.937476                                        LR 0.000010    Time 0.038141    
+2026-06-06 15:44:13,030 - Epoch: [0][  210/  378]    Overall Loss 0.927420    Objective Loss 0.927420                                        LR 0.000010    Time 0.037981    
+2026-06-06 15:44:13,336 - Epoch: [0][  220/  378]    Overall Loss 0.920088    Objective Loss 0.920088                                        LR 0.000010    Time 0.037641    
+2026-06-06 15:44:13,649 - Epoch: [0][  230/  378]    Overall Loss 0.915774    Objective Loss 0.915774                                        LR 0.000010    Time 0.037367    
+2026-06-06 15:44:13,967 - Epoch: [0][  240/  378]    Overall Loss 0.909738    Objective Loss 0.909738                                        LR 0.000010    Time 0.037131    
+2026-06-06 15:44:14,276 - Epoch: [0][  250/  378]    Overall Loss 0.904839    Objective Loss 0.904839                                        LR 0.000010    Time 0.036884    
+2026-06-06 15:44:14,604 - Epoch: [0][  260/  378]    Overall Loss 0.897066    Objective Loss 0.897066                                        LR 0.000010    Time 0.036725    
+2026-06-06 15:44:14,950 - Epoch: [0][  270/  378]    Overall Loss 0.888488    Objective Loss 0.888488                                        LR 0.000010    Time 0.036643    
+2026-06-06 15:44:15,292 - Epoch: [0][  280/  378]    Overall Loss 0.886662    Objective Loss 0.886662                                        LR 0.000010    Time 0.036557    
+2026-06-06 15:44:15,606 - Epoch: [0][  290/  378]    Overall Loss 0.878404    Objective Loss 0.878404                                        LR 0.000010    Time 0.036376    
+2026-06-06 15:44:15,930 - Epoch: [0][  300/  378]    Overall Loss 0.874921    Objective Loss 0.874921                                        LR 0.000010    Time 0.036241    
+2026-06-06 15:44:16,253 - Epoch: [0][  310/  378]    Overall Loss 0.868852    Objective Loss 0.868852                                        LR 0.000010    Time 0.036114    
+2026-06-06 15:44:16,561 - Epoch: [0][  320/  378]    Overall Loss 0.864301    Objective Loss 0.864301                                        LR 0.000010    Time 0.035948    
+2026-06-06 15:44:16,881 - Epoch: [0][  330/  378]    Overall Loss 0.859718    Objective Loss 0.859718                                        LR 0.000010    Time 0.035827    
+2026-06-06 15:44:17,201 - Epoch: [0][  340/  378]    Overall Loss 0.857967    Objective Loss 0.857967                                        LR 0.000010    Time 0.035713    
+2026-06-06 15:44:17,510 - Epoch: [0][  350/  378]    Overall Loss 0.853782    Objective Loss 0.853782                                        LR 0.000010    Time 0.035575    
+2026-06-06 15:44:17,851 - Epoch: [0][  360/  378]    Overall Loss 0.849607    Objective Loss 0.849607                                        LR 0.000010    Time 0.035535    
+2026-06-06 15:44:18,170 - Epoch: [0][  370/  378]    Overall Loss 0.846938    Objective Loss 0.846938                                        LR 0.000010    Time 0.035435    
+2026-06-06 15:44:18,704 - Epoch: [0][  378/  378]    Overall Loss 0.842683    Objective Loss 0.842683    Top1 71.264368    Top5 96.551724    LR 0.000010    Time 0.036095    
+2026-06-06 15:44:18,704 - --- validate (epoch=0)-----------
+2026-06-06 15:44:18,704 - 3012 samples (50 per mini-batch)
+2026-06-06 15:44:18,857 - Epoch: [0][   10/   61]    Loss 0.782381    Top1 75.200000    Top5 96.400000    
+2026-06-06 15:44:19,012 - Epoch: [0][   20/   61]    Loss 0.803264    Top1 75.300000    Top5 96.100000    
+2026-06-06 15:44:19,160 - Epoch: [0][   30/   61]    Loss 0.831633    Top1 74.733333    Top5 95.733333    
+2026-06-06 15:44:19,306 - Epoch: [0][   40/   61]    Loss 0.855828    Top1 74.650000    Top5 95.650000    
+2026-06-06 15:44:19,455 - Epoch: [0][   50/   61]    Loss 0.861272    Top1 74.640000    Top5 95.560000    
+2026-06-06 15:44:19,623 - Epoch: [0][   60/   61]    Loss 0.846149    Top1 75.400000    Top5 95.466667    
+2026-06-06 15:44:19,739 - Epoch: [0][   61/   61]    Loss 0.856192    Top1 75.365206    Top5 95.451527    
+2026-06-06 15:44:19,740 - ==> Top1: 75.365    Top5: 95.452    Loss: 0.856
+
+2026-06-06 15:44:19,740 - ==> Confusion:
+[[151   1   0   2   0   0   0   4   0   1   0   0   0   0   0   0   0   0]
+ [  1  70   0   0   9   6   0   1  15  45   2   7   0  10   0   1   0   1]
+ [  0   1 158   0   0   1   0   1   0   4   0   0   0   0   0   0   0   2]
+ [ 13   0   3 110   0   4   1   7   0   1   0   0   8   1   0   0   6   1]
+ [  0   5   0   0 106   0   0   0   3  23   5   6   0  12   0   0   0   0]
+ [  0   0   0   2   0 164   0   1   1   0   1   0   0   0   2   0   0   0]
+ [  0   0   0   0   0   0 169   2   0   0   0   0   0   0   0   0   0   0]
+ [  4   0   0   1   0   2   1 152   3   0   0   0   7   0   0   0   1   0]
+ [  0   3   0   2   8   1   0   0 113  15   0  27   0   0   2   0   0   0]
+ [  0  11   0   0  23   0   0   0  13  56   7  42   0  14   0   0   0   0]
+ [  1   2   0   1  14   6   0   0   3  19  60  10   0  32   1  16   0   5]
+ [  2   3   0   1  11   0   0   0  28  11   0 110   0   0   2   2   0   0]
+ [  0   0   0   0   0   0   4   4   0   0   0   0 138   0   0   0  14   0]
+ [  6   1   0   0   1   1   0   4   7   2  28   0   1 112   0   5   0   2]
+ [  0   0   0   2   0   0   0   0   0   0   0   0   0   4 164   0   0   0]
+ [  1   2   0   0   0   1   0   0   0   0  12   0   0   0   0 149   0   6]
+ [  0   0   0   0   0   0   0   2   0   0   0   0   9   0   0   0 160   0]
+ [  0   2   1   0   0   1   0   0  17   6   2   9   0   0   0   5   0 128]]
+
+2026-06-06 15:44:19,799 - ==> Best [Val Loss: 0.856   Top1: 75.365   Top5: 95.452   Params: 75360 on epoch: 0]
+2026-06-06 15:44:19,799 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2_checkpoint.pth.tar
+2026-06-06 15:44:19,867 - 
+
+2026-06-06 15:44:19,867 - Training epoch: 18887 samples (50 per mini-batch, world size: 1)
+2026-06-06 15:44:20,206 - Epoch: [1][   10/  378]    Overall Loss 0.715482    Objective Loss 0.715482                                        LR 0.000010    Time 0.033795    
+2026-06-06 15:44:20,525 - Epoch: [1][   20/  378]    Overall Loss 0.696895    Objective Loss 0.696895                                        LR 0.000010    Time 0.032834    
+2026-06-06 15:44:20,840 - Epoch: [1][   30/  378]    Overall Loss 0.727195    Objective Loss 0.727195                                        LR 0.000010    Time 0.032397    
+2026-06-06 15:44:21,160 - Epoch: [1][   40/  378]    Overall Loss 0.724724    Objective Loss 0.724724                                        LR 0.000010    Time 0.032283    
+2026-06-06 15:44:21,473 - Epoch: [1][   50/  378]    Overall Loss 0.708209    Objective Loss 0.708209                                        LR 0.000010    Time 0.032081    
+2026-06-06 15:44:21,808 - Epoch: [1][   60/  378]    Overall Loss 0.701455    Objective Loss 0.701455                                        LR 0.000010    Time 0.032318    
+2026-06-06 15:44:22,131 - Epoch: [1][   70/  378]    Overall Loss 0.728945    Objective Loss 0.728945                                        LR 0.000010    Time 0.032315    
+2026-06-06 15:44:22,442 - Epoch: [1][   80/  378]    Overall Loss 0.719348    Objective Loss 0.719348                                        LR 0.000010    Time 0.032158    
+2026-06-06 15:44:22,797 - Epoch: [1][   90/  378]    Overall Loss 0.716984    Objective Loss 0.716984                                        LR 0.000010    Time 0.032522    
+2026-06-06 15:44:23,143 - Epoch: [1][  100/  378]    Overall Loss 0.711818    Objective Loss 0.711818                                        LR 0.000010    Time 0.032730    
+2026-06-06 15:44:23,455 - Epoch: [1][  110/  378]    Overall Loss 0.712961    Objective Loss 0.712961                                        LR 0.000010    Time 0.032582    
+2026-06-06 15:44:23,766 - Epoch: [1][  120/  378]    Overall Loss 0.710300    Objective Loss 0.710300                                        LR 0.000010    Time 0.032463    
+2026-06-06 15:44:24,083 - Epoch: [1][  130/  378]    Overall Loss 0.707132    Objective Loss 0.707132                                        LR 0.000010    Time 0.032401    
+2026-06-06 15:44:24,394 - Epoch: [1][  140/  378]    Overall Loss 0.705673    Objective Loss 0.705673                                        LR 0.000010    Time 0.032305    
+2026-06-06 15:44:24,710 - Epoch: [1][  150/  378]    Overall Loss 0.705549    Objective Loss 0.705549                                        LR 0.000010    Time 0.032252    
+2026-06-06 15:44:25,032 - Epoch: [1][  160/  378]    Overall Loss 0.701679    Objective Loss 0.701679                                        LR 0.000010    Time 0.032252    
+2026-06-06 15:44:25,346 - Epoch: [1][  170/  378]    Overall Loss 0.697552    Objective Loss 0.697552                                        LR 0.000010    Time 0.032198    
+2026-06-06 15:44:25,659 - Epoch: [1][  180/  378]    Overall Loss 0.692061    Objective Loss 0.692061                                        LR 0.000010    Time 0.032148    
+2026-06-06 15:44:25,970 - Epoch: [1][  190/  378]    Overall Loss 0.689625    Objective Loss 0.689625                                        LR 0.000010    Time 0.032088    
+2026-06-06 15:44:26,281 - Epoch: [1][  200/  378]    Overall Loss 0.689020    Objective Loss 0.689020                                        LR 0.000010    Time 0.032037    
+2026-06-06 15:44:26,607 - Epoch: [1][  210/  378]    Overall Loss 0.685423    Objective Loss 0.685423                                        LR 0.000010    Time 0.032064    
+2026-06-06 15:44:26,945 - Epoch: [1][  220/  378]    Overall Loss 0.679663    Objective Loss 0.679663                                        LR 0.000010    Time 0.032142    
+2026-06-06 15:44:27,268 - Epoch: [1][  230/  378]    Overall Loss 0.677181    Objective Loss 0.677181                                        LR 0.000010    Time 0.032147    
+2026-06-06 15:44:27,592 - Epoch: [1][  240/  378]    Overall Loss 0.673871    Objective Loss 0.673871                                        LR 0.000010    Time 0.032154    
+2026-06-06 15:44:27,950 - Epoch: [1][  250/  378]    Overall Loss 0.674757    Objective Loss 0.674757                                        LR 0.000010    Time 0.032300    
+2026-06-06 15:44:28,270 - Epoch: [1][  260/  378]    Overall Loss 0.674011    Objective Loss 0.674011                                        LR 0.000010    Time 0.032287    
+2026-06-06 15:44:28,582 - Epoch: [1][  270/  378]    Overall Loss 0.670912    Objective Loss 0.670912                                        LR 0.000010    Time 0.032248    
+2026-06-06 15:44:28,893 - Epoch: [1][  280/  378]    Overall Loss 0.666600    Objective Loss 0.666600                                        LR 0.000010    Time 0.032206    
+2026-06-06 15:44:29,202 - Epoch: [1][  290/  378]    Overall Loss 0.665176    Objective Loss 0.665176                                        LR 0.000010    Time 0.032159    
+2026-06-06 15:44:29,523 - Epoch: [1][  300/  378]    Overall Loss 0.664564    Objective Loss 0.664564                                        LR 0.000010    Time 0.032154    
+2026-06-06 15:44:29,839 - Epoch: [1][  310/  378]    Overall Loss 0.663660    Objective Loss 0.663660                                        LR 0.000010    Time 0.032136    
+2026-06-06 15:44:30,155 - Epoch: [1][  320/  378]    Overall Loss 0.661444    Objective Loss 0.661444                                        LR 0.000010    Time 0.032119    
+2026-06-06 15:44:30,467 - Epoch: [1][  330/  378]    Overall Loss 0.660037    Objective Loss 0.660037                                        LR 0.000010    Time 0.032091    
+2026-06-06 15:44:30,785 - Epoch: [1][  340/  378]    Overall Loss 0.658695    Objective Loss 0.658695                                        LR 0.000010    Time 0.032081    
+2026-06-06 15:44:31,104 - Epoch: [1][  350/  378]    Overall Loss 0.657288    Objective Loss 0.657288                                        LR 0.000010    Time 0.032075    
+2026-06-06 15:44:31,415 - Epoch: [1][  360/  378]    Overall Loss 0.659942    Objective Loss 0.659942                                        LR 0.000010    Time 0.032047    
+2026-06-06 15:44:31,725 - Epoch: [1][  370/  378]    Overall Loss 0.658084    Objective Loss 0.658084                                        LR 0.000010    Time 0.032019    
+2026-06-06 15:44:31,981 - Epoch: [1][  378/  378]    Overall Loss 0.657809    Objective Loss 0.657809    Top1 73.563218    Top5 96.551724    LR 0.000010    Time 0.032018    
+2026-06-06 15:44:31,982 - --- validate (epoch=1)-----------
+2026-06-06 15:44:31,982 - 3012 samples (50 per mini-batch)
+2026-06-06 15:44:32,121 - Epoch: [1][   10/   61]    Loss 0.828186    Top1 75.400000    Top5 96.000000    
+2026-06-06 15:44:32,259 - Epoch: [1][   20/   61]    Loss 0.803422    Top1 76.800000    Top5 96.100000    
+2026-06-06 15:44:32,398 - Epoch: [1][   30/   61]    Loss 0.784687    Top1 77.600000    Top5 96.066667    
+2026-06-06 15:44:32,540 - Epoch: [1][   40/   61]    Loss 0.779231    Top1 77.600000    Top5 95.800000    
+2026-06-06 15:44:32,710 - Epoch: [1][   50/   61]    Loss 0.768804    Top1 77.960000    Top5 96.040000    
+2026-06-06 15:44:32,870 - Epoch: [1][   60/   61]    Loss 0.796755    Top1 77.300000    Top5 95.933333    
+2026-06-06 15:44:32,888 - Epoch: [1][   61/   61]    Loss 0.799409    Top1 77.290837    Top5 95.949535    
+2026-06-06 15:44:32,888 - ==> Top1: 77.291    Top5: 95.950    Loss: 0.799
+
+2026-06-06 15:44:32,888 - ==> Confusion:
+[[153   1   0   2   0   0   0   2   0   1   0   0   0   0   0   0   0   0]
+ [  0  89   0   0   4   3   0   0  12  48   3   4   0   3   0   2   0   0]
+ [  0   2 158   0   0   1   0   0   0   2   0   2   0   0   0   0   0   2]
+ [ 13   0   3 115   0   2   1   5   0   1   0   0   7   2   0   0   6   0]
+ [  0   8   0   0 110   0   0   1   3  21   5   4   0   8   0   0   0   0]
+ [  0   0   0   2   0 164   0   1   2   0   0   0   0   0   2   0   0   0]
+ [  0   0   0   0   0   0 169   2   0   0   0   0   0   0   0   0   0   0]
+ [  5   0   0   1   0   1   1 151   3   0   0   0   7   0   0   0   1   1]
+ [  0   1   0   1   4   1   0   0 126  11   0  27   0   0   0   0   0   0]
+ [  0  22   0   0  22   0   0   0  11  45  13  44   0   9   0   0   0   0]
+ [  1   2   0   0  15  10   0   0   2  19  60  11   0  27   0  19   0   4]
+ [  2   3   0   0   9   0   0   0  29   6   0 117   0   0   1   3   0   0]
+ [  0   0   0   0   0   0   4   3   0   0   0   0 142   0   0   0  11   0]
+ [  2   1   0   0   3   2   0   6   5   2  21   0   1 122   0   3   0   2]
+ [  0   0   0   1   0   0   0   0   0   0   0   1   0   3 164   0   0   1]
+ [  0   2   0   0   0   1   0   0   0   0  10   0   0   0   0 154   0   4]
+ [  0   0   0   0   0   0   0   0   0   0   0   0  11   0   0   0 160   0]
+ [  0   2   0   0   0   0   0   0  18   5   2  10   0   0   0   5   0 129]]
+
+2026-06-06 15:44:32,894 - ==> Best [Val Loss: 0.799   Top1: 77.291   Top5: 95.950   Params: 75360 on epoch: 1]
+2026-06-06 15:44:32,894 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2_checkpoint.pth.tar
+2026-06-06 15:44:32,958 - Initiating quantization aware training (QAT)...
+2026-06-06 15:44:33,004 - Collecting statistics for quantization aware training (QAT)...
+2026-06-06 15:44:43,381 - 
+
+2026-06-06 15:44:43,382 - Training epoch: 18887 samples (50 per mini-batch, world size: 1)
+2026-06-06 15:44:44,286 - Epoch: [2][   10/  378]    Overall Loss 0.525934    Objective Loss 0.525934                                        LR 0.000010    Time 0.090336    
+2026-06-06 15:44:44,712 - Epoch: [2][   20/  378]    Overall Loss 0.493723    Objective Loss 0.493723                                        LR 0.000010    Time 0.066379    
+2026-06-06 15:44:45,129 - Epoch: [2][   30/  378]    Overall Loss 0.528733    Objective Loss 0.528733                                        LR 0.000010    Time 0.058168    
+2026-06-06 15:44:45,557 - Epoch: [2][   40/  378]    Overall Loss 0.510842    Objective Loss 0.510842                                        LR 0.000010    Time 0.054313    
+2026-06-06 15:44:45,986 - Epoch: [2][   50/  378]    Overall Loss 0.513424    Objective Loss 0.513424                                        LR 0.000010    Time 0.052027    
+2026-06-06 15:44:46,413 - Epoch: [2][   60/  378]    Overall Loss 0.509718    Objective Loss 0.509718                                        LR 0.000010    Time 0.050469    
+2026-06-06 15:44:46,838 - Epoch: [2][   70/  378]    Overall Loss 0.500159    Objective Loss 0.500159                                        LR 0.000010    Time 0.049315    
+2026-06-06 15:44:47,257 - Epoch: [2][   80/  378]    Overall Loss 0.498930    Objective Loss 0.498930                                        LR 0.000010    Time 0.048392    
+2026-06-06 15:44:47,697 - Epoch: [2][   90/  378]    Overall Loss 0.500648    Objective Loss 0.500648                                        LR 0.000010    Time 0.047898    
+2026-06-06 15:44:48,130 - Epoch: [2][  100/  378]    Overall Loss 0.505046    Objective Loss 0.505046                                        LR 0.000010    Time 0.047438    
+2026-06-06 15:44:48,553 - Epoch: [2][  110/  378]    Overall Loss 0.504844    Objective Loss 0.504844                                        LR 0.000010    Time 0.046967    
+2026-06-06 15:44:48,985 - Epoch: [2][  120/  378]    Overall Loss 0.502604    Objective Loss 0.502604                                        LR 0.000010    Time 0.046647    
+2026-06-06 15:44:49,400 - Epoch: [2][  130/  378]    Overall Loss 0.503237    Objective Loss 0.503237                                        LR 0.000010    Time 0.046249    
+2026-06-06 15:44:49,829 - Epoch: [2][  140/  378]    Overall Loss 0.503828    Objective Loss 0.503828                                        LR 0.000010    Time 0.046006    
+2026-06-06 15:44:50,240 - Epoch: [2][  150/  378]    Overall Loss 0.506821    Objective Loss 0.506821                                        LR 0.000010    Time 0.045678    
+2026-06-06 15:44:50,656 - Epoch: [2][  160/  378]    Overall Loss 0.505035    Objective Loss 0.505035                                        LR 0.000010    Time 0.045423    
+2026-06-06 15:44:51,075 - Epoch: [2][  170/  378]    Overall Loss 0.497901    Objective Loss 0.497901                                        LR 0.000010    Time 0.045212    
+2026-06-06 15:44:51,495 - Epoch: [2][  180/  378]    Overall Loss 0.497218    Objective Loss 0.497218                                        LR 0.000010    Time 0.045030    
+2026-06-06 15:44:51,920 - Epoch: [2][  190/  378]    Overall Loss 0.494702    Objective Loss 0.494702                                        LR 0.000010    Time 0.044898    
+2026-06-06 15:44:52,343 - Epoch: [2][  200/  378]    Overall Loss 0.489801    Objective Loss 0.489801                                        LR 0.000010    Time 0.044768    
+2026-06-06 15:44:52,781 - Epoch: [2][  210/  378]    Overall Loss 0.488742    Objective Loss 0.488742                                        LR 0.000010    Time 0.044718    
+2026-06-06 15:44:53,202 - Epoch: [2][  220/  378]    Overall Loss 0.485610    Objective Loss 0.485610                                        LR 0.000010    Time 0.044598    
+2026-06-06 15:44:53,624 - Epoch: [2][  230/  378]    Overall Loss 0.486684    Objective Loss 0.486684                                        LR 0.000010    Time 0.044490    
+2026-06-06 15:44:54,037 - Epoch: [2][  240/  378]    Overall Loss 0.486643    Objective Loss 0.486643                                        LR 0.000010    Time 0.044357    
+2026-06-06 15:44:54,449 - Epoch: [2][  250/  378]    Overall Loss 0.484577    Objective Loss 0.484577                                        LR 0.000010    Time 0.044229    
+2026-06-06 15:44:54,859 - Epoch: [2][  260/  378]    Overall Loss 0.482207    Objective Loss 0.482207                                        LR 0.000010    Time 0.044104    
+2026-06-06 15:44:55,265 - Epoch: [2][  270/  378]    Overall Loss 0.481418    Objective Loss 0.481418                                        LR 0.000010    Time 0.043973    
+2026-06-06 15:44:55,677 - Epoch: [2][  280/  378]    Overall Loss 0.478098    Objective Loss 0.478098                                        LR 0.000010    Time 0.043874    
+2026-06-06 15:44:56,085 - Epoch: [2][  290/  378]    Overall Loss 0.478695    Objective Loss 0.478695                                        LR 0.000010    Time 0.043766    
+2026-06-06 15:44:56,484 - Epoch: [2][  300/  378]    Overall Loss 0.477821    Objective Loss 0.477821                                        LR 0.000010    Time 0.043635    
+2026-06-06 15:44:56,895 - Epoch: [2][  310/  378]    Overall Loss 0.477378    Objective Loss 0.477378                                        LR 0.000010    Time 0.043554    
+2026-06-06 15:44:57,352 - Epoch: [2][  320/  378]    Overall Loss 0.475826    Objective Loss 0.475826                                        LR 0.000010    Time 0.043620    
+2026-06-06 15:44:57,792 - Epoch: [2][  330/  378]    Overall Loss 0.475515    Objective Loss 0.475515                                        LR 0.000010    Time 0.043629    
+2026-06-06 15:44:58,211 - Epoch: [2][  340/  378]    Overall Loss 0.475465    Objective Loss 0.475465                                        LR 0.000010    Time 0.043579    
+2026-06-06 15:44:58,617 - Epoch: [2][  350/  378]    Overall Loss 0.474648    Objective Loss 0.474648                                        LR 0.000010    Time 0.043492    
+2026-06-06 15:44:59,025 - Epoch: [2][  360/  378]    Overall Loss 0.473261    Objective Loss 0.473261                                        LR 0.000010    Time 0.043415    
+2026-06-06 15:44:59,432 - Epoch: [2][  370/  378]    Overall Loss 0.473680    Objective Loss 0.473680                                        LR 0.000010    Time 0.043343    
+2026-06-06 15:44:59,920 - Epoch: [2][  378/  378]    Overall Loss 0.474294    Objective Loss 0.474294    Top1 78.160920    Top5 97.701149    LR 0.000010    Time 0.043715    
+2026-06-06 15:44:59,920 - --- validate (epoch=2)-----------
+2026-06-06 15:44:59,920 - 3012 samples (50 per mini-batch)
+2026-06-06 15:45:00,174 - Epoch: [2][   10/   61]    Loss 0.907297    Top1 73.400000    Top5 95.000000    
+2026-06-06 15:45:00,416 - Epoch: [2][   20/   61]    Loss 0.834368    Top1 75.200000    Top5 95.900000    
+2026-06-06 15:45:00,657 - Epoch: [2][   30/   61]    Loss 0.848845    Top1 75.600000    Top5 95.800000    
+2026-06-06 15:45:00,897 - Epoch: [2][   40/   61]    Loss 0.823085    Top1 76.250000    Top5 95.950000    
+2026-06-06 15:45:01,139 - Epoch: [2][   50/   61]    Loss 0.819354    Top1 76.600000    Top5 95.960000    
+2026-06-06 15:45:01,376 - Epoch: [2][   60/   61]    Loss 0.785480    Top1 77.566667    Top5 96.100000    
+2026-06-06 15:45:01,507 - Epoch: [2][   61/   61]    Loss 0.778211    Top1 77.622842    Top5 96.115538    
+2026-06-06 15:45:01,508 - ==> Top1: 77.623    Top5: 96.116    Loss: 0.778
+
+2026-06-06 15:45:01,508 - ==> Confusion:
+[[151   2   0   4   0   0   0   2   0   0   0   0   0   0   0   0   0   0]
+ [  0 102   0   0   5   2   0   0   9  41   3   2   0   3   0   1   0   0]
+ [  1   2 155   0   0   2   0   1   0   4   0   0   0   0   0   0   0   2]
+ [ 14   0   3 112   0   3   1   4   0   1   0   0   7   3   0   0   7   0]
+ [  0  10   0   0 107   0   0   0   2  27   4   3   0   6   0   1   0   0]
+ [  0   0   0   2   0 163   0   2   2   0   1   0   0   0   1   0   0   0]
+ [  0   0   0   0   0   0 169   2   0   0   0   0   0   0   0   0   0   0]
+ [  4   0   0   2   0   1   1 152   3   0   0   0   6   0   0   0   1   1]
+ [  0   4   0   1   5   1   0   0 121   9   0  30   0   0   0   0   0   0]
+ [  0  28   0   0  18   0   0   0   9  44  12  44   0  11   0   0   0   0]
+ [  1   6   0   0  13   8   0   0   3  19  66  10   0  18   3  18   0   5]
+ [  2   4   0   0   7   0   0   0  26   6   0 121   0   0   1   3   0   0]
+ [  0   0   0   0   0   0   4   4   0   0   0   0 139   0   0   0  13   0]
+ [  4   2   0   0   3   2   0   6   4   1  16   0   0 124   0   2   0   6]
+ [  0   0   0   2   0   0   0   0   0   0   0   1   0   3 163   0   0   1]
+ [  0   2   0   0   0   0   0   0   0   0  10   0   0   0   0 154   0   5]
+ [  0   0   0   0   0   0   0   0   0   0   0   0   6   0   0   0 165   0]
+ [  0   1   0   0   1   0   0   0  18   7   1   9   0   0   0   4   0 130]]
+
+2026-06-06 15:45:01,513 - ==> Best [Val Loss: 0.778   Top1: 77.623   Top5: 96.116   Params: 75360 on epoch: 2]
+2026-06-06 15:45:01,514 - Saving checkpoint to: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2_qat_checkpoint.pth.tar
+2026-06-06 15:45:01,561 - --- test (ckpt) ---------------------
+2026-06-06 15:45:01,562 - 6097 samples (50 per mini-batch)
+2026-06-06 15:45:01,809 - Test: [   10/  122]    Loss 0.737904    Top1 78.600000    Top5 97.600000    
+2026-06-06 15:45:02,053 - Test: [   20/  122]    Loss 0.808927    Top1 77.500000    Top5 97.400000    
+2026-06-06 15:45:02,290 - Test: [   30/  122]    Loss 0.767762    Top1 78.200000    Top5 97.733333    
+2026-06-06 15:45:02,527 - Test: [   40/  122]    Loss 0.788444    Top1 77.700000    Top5 97.600000    
+2026-06-06 15:45:02,789 - Test: [   50/  122]    Loss 0.786333    Top1 77.520000    Top5 97.520000    
+2026-06-06 15:45:03,038 - Test: [   60/  122]    Loss 0.793945    Top1 77.233333    Top5 97.400000    
+2026-06-06 15:45:03,275 - Test: [   70/  122]    Loss 0.791290    Top1 77.371429    Top5 97.457143    
+2026-06-06 15:45:03,513 - Test: [   80/  122]    Loss 0.786419    Top1 77.525000    Top5 97.375000    
+2026-06-06 15:45:03,752 - Test: [   90/  122]    Loss 0.783577    Top1 77.288889    Top5 97.333333    
+2026-06-06 15:45:03,991 - Test: [  100/  122]    Loss 0.780827    Top1 77.400000    Top5 97.400000    
+2026-06-06 15:45:04,228 - Test: [  110/  122]    Loss 0.788987    Top1 77.218182    Top5 97.363636    
+2026-06-06 15:45:04,462 - Test: [  120/  122]    Loss 0.792304    Top1 77.300000    Top5 97.300000    
+2026-06-06 15:45:04,689 - Test: [  122/  122]    Loss 0.793180    Top1 77.218304    Top5 97.293751    
+2026-06-06 15:45:04,689 - ==> Top1: 77.218    Top5: 97.294    Loss: 0.793
+
+2026-06-06 15:45:04,690 - ==> Confusion:
+[[327   0   0   1   0   2   0  11   0   0   0   0   0   0   0   0   0   0]
+ [  1 155   0   0  20   0   0   0  59  33  13  43   1  13   1   0   0   2]
+ [  0   0 307   0   0   0   0   0   0   0   0   0   0   0  34   0   0   0]
+ [  2   0   1 333   0   0   4   0   0   0   0   0   0   0   0   0   0   0]
+ [  0  24   0   0 191   0   0   1   5  31  24  43   1  21   0   0   0   0]
+ [  1   1   0   0   0 294   0  22   4   0   0   2   5   1   0   0   7   0]
+ [  0   0   0   0   0   0 336   1   0   0   0   0   1   0   0   0   0   0]
+ [ 11   0   0   0   0   6   0 305   0   0   0   0   8   3   0   0   6   1]
+ [  0  29  12   1  14   4   0   2 181  21   3  55   2   7   0   2   0   5]
+ [  1  65   0   0  40   2   0   0  20  86  39  62   0  23   1   0   0   2]
+ [  5  24   0   0  15  18   0   1   6  21 164   5   0  54   2   9   1   3]
+ [  0  14   0   0  17   0   0   0  31  11   2 242   0  18   0   0   0   1]
+ [  0   0   0   0   0   3   0  11   0   0   0   0 282   0   0   0  46   0]
+ [  1   7   0   0   4   2   0   9   4  12  50   2   1 236   0   6   0   1]
+ [  0   0   1   0   0   1   1   0   2   0   0   0   0   2 333   2   0   0]
+ [  0   1   0   0   0   0   0   3   1   0   1   0   0   0   1 303   0  30]
+ [  0   0   0   0   0   2   0   3   0   0   0   0   8   0   0   0 328   0]
+ [  0   0   0   0   0   2   0   0   0   2   0   0   0   0   0  26   0 305]]
+
+2026-06-06 15:45:04,690 - --- test (best) ---------------------
+2026-06-06 15:45:04,690 - => loading checkpoint /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2_qat_best.pth.tar
+2026-06-06 15:45:04,694 - => Checkpoint contents:
++----------------------+-------------+---------------+
+| Key                  | Type        | Value         |
+|----------------------+-------------+---------------|
+| arch                 | str         | ai85harresnet |
+| compression_sched    | dict        |               |
+| epoch                | int         | 2             |
+| extras               | dict        |               |
+| optimizer_state_dict | dict        |               |
+| optimizer_type       | type        | Adam          |
+| state_dict           | OrderedDict |               |
++----------------------+-------------+---------------+
+
+2026-06-06 15:45:04,694 - => Checkpoint['extras'] contents:
++------------------+--------+--------------------+
+| Key              | Type   | Value              |
+|------------------+--------+--------------------|
+| best_epoch       | int    | 2                  |
+| best_mAP         | int    | 0                  |
+| best_top1        | float  | 77.62284196547145  |
+| best_val_loss    | float  | 0.7782107161693885 |
+| current_mAP      | int    | 0                  |
+| current_top1     | float  | 77.62284196547145  |
+| current_val_loss | float  | 0.7782107161693885 |
+| select_best_by   | str    | val_loss           |
++------------------+--------+--------------------+
+
+2026-06-06 15:45:04,695 - Loaded compression schedule from checkpoint (epoch 2)
+2026-06-06 15:45:04,758 - => loaded 'state_dict' from checkpoint '/Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2_qat_best.pth.tar'
+2026-06-06 15:45:04,759 - 6097 samples (50 per mini-batch)
+2026-06-06 15:45:05,014 - Test: [   10/  122]    Loss 0.841506    Top1 74.800000    Top5 97.200000    
+2026-06-06 15:45:05,260 - Test: [   20/  122]    Loss 0.807120    Top1 76.200000    Top5 97.200000    
+2026-06-06 15:45:05,503 - Test: [   30/  122]    Loss 0.773776    Top1 77.000000    Top5 97.533333    
+2026-06-06 15:45:05,738 - Test: [   40/  122]    Loss 0.769571    Top1 77.550000    Top5 97.500000    
+2026-06-06 15:45:05,971 - Test: [   50/  122]    Loss 0.785021    Top1 77.560000    Top5 97.240000    
+2026-06-06 15:45:06,204 - Test: [   60/  122]    Loss 0.775631    Top1 77.733333    Top5 97.300000    
+2026-06-06 15:45:06,441 - Test: [   70/  122]    Loss 0.795425    Top1 77.514286    Top5 97.142857    
+2026-06-06 15:45:06,681 - Test: [   80/  122]    Loss 0.794670    Top1 77.200000    Top5 97.100000    
+2026-06-06 15:45:06,920 - Test: [   90/  122]    Loss 0.787193    Top1 77.466667    Top5 97.244444    
+2026-06-06 15:45:07,163 - Test: [  100/  122]    Loss 0.792671    Top1 77.220000    Top5 97.300000    
+2026-06-06 15:45:07,399 - Test: [  110/  122]    Loss 0.790982    Top1 77.181818    Top5 97.218182    
+2026-06-06 15:45:07,653 - Test: [  120/  122]    Loss 0.795110    Top1 77.133333    Top5 97.283333    
+2026-06-06 15:45:07,708 - Test: [  122/  122]    Loss 0.793078    Top1 77.218304    Top5 97.293751    
+2026-06-06 15:45:07,708 - ==> Top1: 77.218    Top5: 97.294    Loss: 0.793
+
+2026-06-06 15:45:07,708 - ==> Confusion:
+[[327   0   0   1   0   2   0  11   0   0   0   0   0   0   0   0   0   0]
+ [  1 155   0   0  20   0   0   0  59  33  13  43   1  13   1   0   0   2]
+ [  0   0 307   0   0   0   0   0   0   0   0   0   0   0  34   0   0   0]
+ [  2   0   1 333   0   0   4   0   0   0   0   0   0   0   0   0   0   0]
+ [  0  24   0   0 191   0   0   1   5  31  24  43   1  21   0   0   0   0]
+ [  1   1   0   0   0 294   0  22   4   0   0   2   5   1   0   0   7   0]
+ [  0   0   0   0   0   0 336   1   0   0   0   0   1   0   0   0   0   0]
+ [ 11   0   0   0   0   6   0 305   0   0   0   0   8   3   0   0   6   1]
+ [  0  29  12   1  14   4   0   2 181  21   3  55   2   7   0   2   0   5]
+ [  1  65   0   0  40   2   0   0  20  86  39  62   0  23   1   0   0   2]
+ [  5  24   0   0  15  18   0   1   6  21 164   5   0  54   2   9   1   3]
+ [  0  14   0   0  17   0   0   0  31  11   2 242   0  18   0   0   0   1]
+ [  0   0   0   0   0   3   0  11   0   0   0   0 282   0   0   0  46   0]
+ [  1   7   0   0   4   2   0   9   4  12  50   2   1 236   0   6   0   1]
+ [  0   0   1   0   0   1   1   0   2   0   0   0   0   2 333   2   0   0]
+ [  0   1   0   0   0   0   0   3   1   0   1   0   0   0   1 303   0  30]
+ [  0   0   0   0   0   2   0   3   0   0   0   0   8   0   0   0 328   0]
+ [  0   0   0   0   0   2   0   0   0   2   0   0   0   0   0  26   0 305]]
+
+2026-06-06 15:45:07,711 - 
+2026-06-06 15:45:07,711 - Log file for this run: /Users/berkay/MLonMCU/AI/ai8x-training/pipeline/wisdm_models_final/logs/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404/wisdm_final_minqat_resnet_kd_fold2___2026.06.06-154404.log

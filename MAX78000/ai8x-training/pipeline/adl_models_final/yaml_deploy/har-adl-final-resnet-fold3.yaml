@@ -1,0 +1,287 @@
+---
+# YAML template -- requires manual editing, particularly with regard to out_offset and processors
+# Generated for MAX78000 with input format CHW
+#
+# Residual blocks are manually routed in the gapped layout expected by the
+# MAX78000 eltwise-add path:
+#   skip operand -> base offset with write_gap: 1
+#   conv operand -> base offset + 4 with write_gap: 1
+#   add          -> reads from the shared base offset
+
+arch: ai85harresnet
+dataset: adl_fold3
+
+layers:
+  # Layer 0
+  - name: stem_Conv_16  # stem_Conv_16 fused with stem.activate
+    # input shape: (3, 300)
+    data_format: CHW
+    processors: 0x0000000100010001
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 5
+    pad: 2
+    activate: Relu
+    # output shape: (32, 300)
+
+  # Layer 1: residual-1 skip operand, re-formed with gap
+  - name: res1_a
+    # input shape: (32, 300)
+    in_sequences: [stem_Conv_16]
+    in_offset: 0x4000
+    processors: 0x00000000ffffffff
+    output_processors: 0x00000000ffffffff
+    out_offset: 0x0000
+    op: Passthrough
+    write_gap: 1
+    # output shape: (32, 300)
+
+  # Layer 2
+  - name: res1.conv1_Conv_15  # res1.conv1_Conv_15 fused with res1.conv1.activate
+    # input shape: (32, 300)
+    in_sequences: [stem_Conv_16]
+    in_offset: 0x4000
+    processors: 0x00000000ffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    # output shape: (32, 300)
+
+  # Layer 3: residual-1 conv operand, paired with res1_a at 0x4004
+  - name: res1.conv2_Conv_15
+    # input shape: (32, 300)
+    in_sequences: [res1.conv1_Conv_15]
+    in_offset: 0x4000
+    processors: 0x00000000ffffffff
+    out_offset: 0x0004
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: None
+    write_gap: 1
+    # output shape: (32, 300)
+
+  # Layer 4
+  - name: res1.add
+    # input shape: (32, 300), (32, 300)
+    in_sequences: [res1_a, res1.conv2_Conv_15]
+    in_offset: 0x0000
+    processors: 0x00000000ffffffff
+    out_offset: 0x4000
+    op: None
+    eltwise: Add
+    operands: 2
+    # output shape: (32, 300)
+
+  # Layer 5: materialized post-add ReLU
+  - name: res1.relu_Conv_1
+    # input shape: (32, 300)
+    in_sequences: [res1.add]
+    in_offset: 0x4000
+    processors: 0x00000000ffffffff
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 1
+    pad: 0
+    activate: Relu
+    # output shape: (32, 300)
+
+  # Layer 6
+  - name: conv2_Conv_15  # pool1.pool and conv2_Conv_15 fused with conv2.activate
+    # input shape: (32, 300)
+    in_sequences: [res1.relu_Conv_1]
+    in_offset: 0x0000
+    processors: 0x00000000ffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    max_pool: 2
+    pool_stride: 2
+    pool_dilation: [1, 1]
+    # output shape: (64, 150)
+
+  # Layer 7: residual-2 skip operand, re-formed with gap
+  - name: res2_a
+    # input shape: (64, 150)
+    in_sequences: [conv2_Conv_15]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    output_processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Passthrough
+    write_gap: 1
+    # output shape: (64, 150)
+
+  # Layer 8
+  - name: res2.conv1_Conv_15  # res2.conv1_Conv_15 fused with res2.conv1.activate
+    # input shape: (64, 150)
+    in_sequences: [conv2_Conv_15]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    # output shape: (64, 150)
+
+  # Layer 9: residual-2 conv operand, paired with res2_a at 0x4004
+  - name: res2.conv2_Conv_15
+    # input shape: (64, 150)
+    in_sequences: [res2.conv1_Conv_15]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x0004
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: None
+    write_gap: 1
+    # output shape: (64, 150)
+
+  # Layer 10
+  - name: res2.add
+    # input shape: (64, 150), (64, 150)
+    in_sequences: [res2_a, res2.conv2_Conv_15]
+    in_offset: 0x0000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: None
+    eltwise: Add
+    operands: 2
+    # output shape: (64, 150)
+
+  # Layer 11: materialized post-add ReLU
+  - name: res2.relu_Conv_1
+    # input shape: (64, 150)
+    in_sequences: [res2.add]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 1
+    pad: 0
+    activate: Relu
+    # output shape: (64, 150)
+
+  # Layer 12
+  - name: pool2.pool
+    # input shape: (64, 150)
+    in_sequences: [res2.relu_Conv_1]
+    in_offset: 0x0000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Passthrough
+    max_pool: 5
+    pool_stride: 5
+    pool_dilation: [1, 1]
+    # output shape: (64, 30)
+
+  # Layer 13: residual-3 skip operand, re-formed with gap
+  - name: res3_a
+    # input shape: (64, 30)
+    in_sequences: [pool2.pool]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    output_processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Passthrough
+    write_gap: 1
+    # output shape: (64, 30)
+
+  # Layer 14
+  - name: res3.conv1_Conv_15  # res3.conv1_Conv_15 fused with res3.conv1.activate
+    # input shape: (64, 30)
+    in_sequences: [pool2.pool]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    # output shape: (64, 30)
+
+  # Layer 15: residual-3 conv operand, paired with res3_a at 0x4004
+  - name: res3.conv2_Conv_15
+    # input shape: (64, 30)
+    in_sequences: [res3.conv1_Conv_15]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x0004
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: None
+    write_gap: 1
+    # output shape: (64, 30)
+
+  # Layer 16
+  - name: res3.add
+    # input shape: (64, 30), (64, 30)
+    in_sequences: [res3_a, res3.conv2_Conv_15]
+    in_offset: 0x0000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: None
+    eltwise: Add
+    operands: 2
+    # output shape: (64, 30)
+
+  # Layer 17: materialized post-add ReLU
+  - name: res3.relu_Conv_1
+    # input shape: (64, 30)
+    in_sequences: [res3.add]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: Conv1d
+    kernel_size: 1
+    pad: 0
+    activate: Relu
+    # output shape: (64, 30)
+
+  # Layer 18
+  - name: conv4_Conv_15  # pool3.pool and conv4_Conv_15 fused with conv4.activate
+    # input shape: (64, 30)
+    in_sequences: [res3.relu_Conv_1]
+    in_offset: 0x0000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    op: Conv1d
+    kernel_size: 3
+    pad: 1
+    activate: Relu
+    max_pool: 5
+    pool_stride: 5
+    pool_dilation: [1, 1]
+    # output shape: (64, 6)
+
+  # Layer 19
+  - name: gap_pool  # gap.pool
+    # input shape: (64, 6)
+    in_sequences: [conv4_Conv_15]
+    in_offset: 0x4000
+    processors: 0xffffffffffffffff
+    out_offset: 0x0000
+    op: None
+    activate: None
+    avg_pool: [6, 1]
+    pool_stride: [6, 1]
+    # output shape: (64, 1)
+
+  # Layer 20
+  - name: fc_Gemm_11
+    # input shape: (64, 1)
+    in_sequences: [gap_pool]
+    in_offset: 0x0000
+    processors: 0xffffffffffffffff
+    out_offset: 0x4000
+    output_width: 32
+    op: Linear
+    activate: None
+    # output shape: (5,)

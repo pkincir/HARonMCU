@@ -1,0 +1,14 @@
+Waiting...
+
+*** CNN Inference Test har-small-scratch-fold0 ***
+
+*** PASS ***
+
+Approximate inference time: 910 us
+
+Classification results:
+[ -13624] -> Class 0: 0.4%
+[-105104] -> Class 1: 0.0%
+[ -42184] -> Class 2: 0.1%
+[ -88120] -> Class 3: 0.0%
+[ 119416] -> Class 4: 99.5%

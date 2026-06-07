@@ -1,0 +1,52 @@
+{
+  "ckpt_pattern": [
+    "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold{fold}_group{fold}.pt"
+  ],
+  "data_root": "../dataset/downstream/wisdm_30hz_clean",
+  "fold_macro_f1_mean": 0.7189024914022746,
+  "fold_macro_f1_std": 0.04125912205037149,
+  "folds": [
+    {
+      "checkpoint": "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold0_group0.pt",
+      "fold": 0,
+      "fold_macro_f1": 0.6710897018550525,
+      "n_subjects": 10,
+      "n_test": 6087
+    },
+    {
+      "checkpoint": "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold1_group1.pt",
+      "fold": 1,
+      "fold_macro_f1": 0.7289146654582164,
+      "n_subjects": 10,
+      "n_test": 6078
+    },
+    {
+      "checkpoint": "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold2_group2.pt",
+      "fold": 2,
+      "fold_macro_f1": 0.7233485579648956,
+      "n_subjects": 10,
+      "n_test": 6097
+    },
+    {
+      "checkpoint": "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold3_group3.pt",
+      "fold": 3,
+      "fold_macro_f1": 0.7882544220744401,
+      "n_subjects": 10,
+      "n_test": 6085
+    },
+    {
+      "checkpoint": "student/checkpoints/teacher_ispl/from_scratch_wisdm_isplinception_raw_aug_cv-groupshuffle5x-test0.2_val-groupshuffle0.125_seed42_03-06-2026_13-31-58_b256_fold4_group4.pt",
+      "fold": 4,
+      "fold_macro_f1": 0.6829051096587683,
+      "n_subjects": 10,
+      "n_test": 6068
+    }
+  ],
+  "model": "isplinception",
+  "n_subject_evals": 50,
+  "num_splits": 5,
+  "seed": 42,
+  "subjectwise_macro_f1_mean": 0.700881077388158,
+  "subjectwise_macro_f1_std": 0.1255671118670885,
+  "test_size": 0.2
+}

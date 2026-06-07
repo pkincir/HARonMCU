@@ -1,0 +1,20 @@
+---
+# QAT policy for HAR student networks (ai85hartiny / ai85harsmall /
+# ai85harresnet) on ADL.
+#
+# `start_epoch` is when train.py switches the model into quantization-aware
+# training mode (BN folding + simulated int8 weights/activations). The right
+# value depends on whether you are training from scratch or warm-starting from
+# a float-distilled checkpoint:
+#
+#   * From-scratch (`train.py` with no --exp-load-weights-from):
+#       leave start_epoch at 30 -- gives the float model time to converge
+#       before quantization noise is introduced.
+#
+#   * Warm-start from a final ai8x-scale float Tiny/Small/ResNet checkpoint
+#     (`--exp-load-weights-from <ported_ckpt.pth.tar>`):
+#       use policies/qat_policy_har_warmstart.yaml. The float weights are
+#       already converged; the short warm-up happens before BN folding/QAT
+#       statistics collection.
+start_epoch: 30
+weight_bits: 8

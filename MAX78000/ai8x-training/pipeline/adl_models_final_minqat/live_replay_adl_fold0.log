@@ -1,0 +1,162 @@
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0000 phase=idle elapsed=-3.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0000 phase=idle elapsed=-3.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< no READY seen after 5.0s; sending window anyway
+< RESULT sample=1 time_us=252 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0001 phase=idle elapsed=-2.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0001 phase=idle elapsed=-2.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=2 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0002 phase=idle elapsed=-2.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0002 phase=idle elapsed=-2.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=3 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0003 phase=idle elapsed=-1.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0003 phase=idle elapsed=-1.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=4 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0004 phase=idle elapsed=-1.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0004 phase=idle elapsed=-1.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=5 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0005 phase=idle elapsed=-0.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0005 phase=idle elapsed=-0.500s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=6 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:48 ===
+sample: replay_live_0006 phase=replay elapsed=0.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0006 phase=replay elapsed=0.000s revealed=0/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=7 time_us=250 pred=2 label=getup_bed logits=-59360,16128,32000,14032,-28816 probs_x10pct=8,241,481,241,30
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0007 phase=replay elapsed=0.500s revealed=15/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0007 phase=replay elapsed=0.500s revealed=15/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=8 time_us=250 pred=2 label=getup_bed logits=-53584,5320,37496,7600,-32080 probs_x10pct=10,158,634,158,40
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0008 phase=replay elapsed=1.000s revealed=30/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0008 phase=replay elapsed=1.000s revealed=30/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=9 time_us=250 pred=2 label=getup_bed logits=-51360,6264,31080,9392,-25224 probs_x10pct=16,131,525,262,66
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0009 phase=replay elapsed=1.500s revealed=45/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0009 phase=replay elapsed=1.500s revealed=45/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=10 time_us=250 pred=2 label=getup_bed logits=-44400,-6216,29208,-648,-13520 probs_x10pct=37,148,593,148,74
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0010 phase=replay elapsed=2.000s revealed=60/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0010 phase=replay elapsed=2.000s revealed=60/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=11 time_us=250 pred=2 label=getup_bed logits=-43448,-7648,28920,360,-13312 probs_x10pct=37,148,593,148,74
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0011 phase=replay elapsed=2.500s revealed=75/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0011 phase=replay elapsed=2.500s revealed=75/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=12 time_us=250 pred=2 label=getup_bed logits=-39240,-12976,35336,-4888,-13336 probs_x10pct=20,82,653,163,82
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0012 phase=replay elapsed=3.000s revealed=90/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0012 phase=replay elapsed=3.000s revealed=90/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=13 time_us=250 pred=2 label=getup_bed logits=-31200,-24864,29376,-16768,2816 probs_x10pct=40,80,640,80,160
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0013 phase=replay elapsed=3.500s revealed=105/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0013 phase=replay elapsed=3.500s revealed=105/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=14 time_us=250 pred=2 label=getup_bed logits=-25776,-33112,23888,-25568,10936 probs_x10pct=67,67,533,67,267
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0014 phase=replay elapsed=4.000s revealed=120/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0014 phase=replay elapsed=4.000s revealed=120/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=15 time_us=250 pred=2 label=getup_bed logits=-22040,-26968,32192,-17376,2056 probs_x10pct=80,40,640,80,160
+
+=== 2026-06-06T17:15:49 ===
+sample: replay_live_0015 phase=replay elapsed=4.500s revealed=135/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0015 phase=replay elapsed=4.500s revealed=135/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=16 time_us=250 pred=2 label=getup_bed logits=-12752,-40816,23568,-35336,21024 probs_x10pct=105,26,421,26,421
+
+=== 2026-06-06T17:15:50 ===
+sample: replay_live_0016 phase=replay elapsed=5.000s revealed=150/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0016 phase=replay elapsed=5.000s revealed=150/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=17 time_us=250 pred=4 label=walk logits=-8728,-41808,22448,-35520,24248 probs_x10pct=105,26,421,26,421
+
+=== 2026-06-06T17:15:50 ===
+sample: replay_live_0017 phase=replay elapsed=5.500s revealed=165/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0017 phase=replay elapsed=5.500s revealed=165/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=18 time_us=250 pred=4 label=walk logits=-6520,-52088,23864,-44968,26256 probs_x10pct=107,13,427,27,427
+
+=== 2026-06-06T17:15:51 ===
+sample: replay_live_0018 phase=replay elapsed=6.000s revealed=180/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0018 phase=replay elapsed=6.000s revealed=180/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=19 time_us=250 pred=4 label=walk logits=-2544,-41560,21104,-35552,27176 probs_x10pct=105,26,421,26,421
+
+=== 2026-06-06T17:15:51 ===
+sample: replay_live_0019 phase=replay elapsed=6.500s revealed=195/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0019 phase=replay elapsed=6.500s revealed=195/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=20 time_us=250 pred=4 label=walk logits=6248,-58656,19312,-54584,40896 probs_x10pct=140,9,281,9,561
+
+=== 2026-06-06T17:15:52 ===
+sample: replay_live_0020 phase=replay elapsed=7.000s revealed=210/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0020 phase=replay elapsed=7.000s revealed=210/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=21 time_us=250 pred=4 label=walk logits=10016,-58264,12656,-52408,43296 probs_x10pct=163,10,163,10,653
+
+=== 2026-06-06T17:15:52 ===
+sample: replay_live_0021 phase=replay elapsed=7.500s revealed=225/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0021 phase=replay elapsed=7.500s revealed=225/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=22 time_us=250 pred=4 label=walk logits=8912,-56976,16600,-51448,37928 probs_x10pct=139,9,278,17,557
+
+=== 2026-06-06T17:15:53 ===
+sample: replay_live_0022 phase=replay elapsed=8.000s revealed=240/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0022 phase=replay elapsed=8.000s revealed=240/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=23 time_us=250 pred=4 label=walk logits=15208,-60616,4528,-60440,59904 probs_x10pct=99,6,99,6,790
+
+=== 2026-06-06T17:15:53 ===
+sample: replay_live_0023 phase=replay elapsed=8.500s revealed=255/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0023 phase=replay elapsed=8.500s revealed=255/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=24 time_us=250 pred=4 label=walk logits=20280,-64640,2232,-64496,62432 probs_x10pct=105,3,52,3,837
+
+=== 2026-06-06T17:15:54 ===
+sample: replay_live_0024 phase=replay elapsed=9.000s revealed=270/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0024 phase=replay elapsed=9.000s revealed=270/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=25 time_us=250 pred=4 label=walk logits=21392,-58352,1600,-56336,58776 probs_x10pct=180,6,90,6,719
+
+=== 2026-06-06T17:15:54 ===
+sample: replay_live_0025 phase=replay elapsed=9.500s revealed=285/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0025 phase=replay elapsed=9.500s revealed=285/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=26 time_us=250 pred=4 label=walk logits=22376,-70656,2336,-71664,68784 probs_x10pct=105,2,52,2,839
+
+=== 2026-06-06T17:15:55 ===
+sample: replay_live_0026 phase=replay elapsed=10.000s revealed=300/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+> Sending: replay_live_0026 phase=replay elapsed=10.000s revealed=300/300 source=pipeline/adl_models_final_minqat/samples/sample_adl_fold0.npy
+< READY ADL1 BYTES 900
+< RESULT sample=27 time_us=250 pred=4 label=walk logits=24104,-62800,-6504,-68560,75512 probs_x10pct=108,3,27,2,861
+
